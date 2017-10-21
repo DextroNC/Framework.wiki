@@ -43,3 +43,6 @@ Select what you desire. Usually we use at least 5-15% fog just to limit view dis
 Use Manual Overwrite especially for Wind.
 
 Tip: Select Weather last. Building a Night Mission in the Editor is visually annoying. Just set the weather last and test it with an Editor preview.
+
+# Framework Settings
+_>>Mission Folder>>7R>>fn_systemInit_
