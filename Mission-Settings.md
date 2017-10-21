@@ -61,7 +61,5 @@ _/Mission Folder/7R/fn_systemInit.sqf_
 Whenever you need a public variable for trigger conditions, define and initialize it here. 
 
 Examples:
-
 phase = 0;
-
 wave = true;
