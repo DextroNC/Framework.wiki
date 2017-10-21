@@ -45,4 +45,18 @@ Use Manual Overwrite especially for Wind.
 Tip: Select Weather last. Building a Night Mission in the Editor is visually annoying. Just set the weather last and test it with an Editor preview.
 
 # Framework Settings
-_>>Mission Folder>>7R>>fn_systemInit_
+_/Mission Folder/7R/fn_systemInit.sqf_
+
+* SR_Night (true/false) => Select wether it is a Night Mission or not. It will allow Players Night Gear if you select that option (default: false)
+* ace_medical_poisonKit (true/false) => Defines if a Player receives an Atropine when equipping his Gasmask for the first time or not (default: true)
+* ExfilHeloLock (true/false) => If true it locks the Exfil Helicopter, result: no Exfil available (default: false)
+* SupplyDropAmmo (number) => Amount of Supply Drops available (default: 8)
+* ArtilleryCallAmmo (number) => Amount of Artillery Rounds available (default: 0 or 30)
+* ace_trenches_trenchSupplies (number) => Amount of Trench Construction Supplies available (default: 0 or 100)
+
+**Additional Variable Init:**
+Whenever you need a public variable for trigger conditions, define and initialize it here. 
+
+Examples:
+phase = 0;
+wave = true;
