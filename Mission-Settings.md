@@ -42,7 +42,9 @@ _>>Attributes>>Environment_
 Select what you desire. Usually we use at least 5-15% fog just to limit view distance a little by nature.
 Use Manual Overwrite especially for Wind.
 
-Tip: Select Weather last. Building a Night Mission in the Editor is visually annoying. Just set the weather last and test it with an Editor preview.
+Tip: 
+
+Select Weather last. Building a Night Mission in the Editor is visually annoying. Just set the weather last and test it with an Editor preview.
 
 # Framework Settings
 _/Mission Folder/7R/fn_systemInit.sqf_
@@ -55,8 +57,11 @@ _/Mission Folder/7R/fn_systemInit.sqf_
 * ace_trenches_trenchSupplies (number) => Amount of Trench Construction Supplies available (default: 0 or 100)
 
 **Additional Variable Init:**
+
 Whenever you need a public variable for trigger conditions, define and initialize it here. 
 
 Examples:
+
 phase = 0;
+
 wave = true;
