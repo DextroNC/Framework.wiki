@@ -13,15 +13,21 @@ _/Mission Folder/7R/Template/fn_spawnTemplate.sqf_
 * It has multiple Modes depeding on what you want
 
 ## Garrison Mode
-`nul=["spawn marker name","GARRISON",dispersion range number, template number,allow units on roofs (true/false), equal dispersion over area (true/false)] spawn fw_fnc_spawnTemplate;`
+* Parameters:
+** Spawn Location as String of Marker Name
+** Mode = "GARRISON" as String
+** Template Number as Integer
+** Range as Integer (-1 = only closest building)
+** Units placed on Roofs as Boolean (default: false)
+** Equal Spreading of Units as Boolean (default: false)
 
 Examples:
 ```` 
 // Equal Spreading with Rooftops over 200m Radius from Spawn Location for Template 3
-nul=["a1","GARRISON",200,3,true,true] spawn fw_fnc_spawnTemplate;
+nul=["a1","GARRISON",3,200,true,true] spawn fw_fnc_spawnTemplate;
 
 // Closest Building from spawn location for Template 4 without Rooftops and Equal Spreading
-nul=["a2","GARRISON",-1,4,false,false] spawn fw_fnc_spawnTemplate;
+nul=["a2","GARRISON",4,-1,false,false] spawn fw_fnc_spawnTemplate;
 ````
 
 ## Patrol Mode
