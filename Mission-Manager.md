@@ -10,3 +10,24 @@ To Execute:
 * Comments => Comment which cause does what `// Comment`
 * No `nul=` required inside Mission Manager
 * Variable Usage => You can variables and set them inside Mission Manager and have them as Trigger Condition
+* Parameter Init => You can add Mission Manager wide variables below the Parameter Init before the Switch-Do-Loop
+
+Example:
+`
+...
+params ["_nbr"];
+_template = [1,2,3,4,5];
+
+// Phase Case means Phase
+switch (_nbr) do {
+    //Counter Attack Phase 1
+    case 1: {
+		["a1","PATROL",(selectRandom _template),["a1","AWARE","FULL"]] spawn fw_fnc_spawnTemplate; 
+    };
+    //Counter Attack Phase 2
+    case 2: {
+		["a2","PATROL",(selectRandom _template),["a2","AWARE","FULL"]] spawn fw_fnc_spawnTemplate; 
+    };
+...
+`
+Spawn a Patrol in each case selecting a random template saved unit from _template array.
