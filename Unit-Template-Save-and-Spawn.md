@@ -13,13 +13,13 @@ _/Mission Folder/7R/Template/fn_spawnTemplate.sqf_
 * It has multiple Modes depeding on what you want
 
 ## Garrison Mode
-* Parameters:
-** Spawn Location as String of Marker Name
-** Mode = "GARRISON" as String
-** Template Number as Integer
-** Range as Integer (-1 = only closest building)
-** Units placed on Roofs as Boolean (default: false)
-** Equal Spreading of Units as Boolean (default: false)
+Parameters:
+* Spawn Location as String of Marker Name
+* Mode = "GARRISON" as String
+* Template Number as Integer
+* Range as Integer (-1 = only closest building)
+* Units placed on Roofs as Boolean (default: false)
+* Equal Spreading of Units as Boolean (default: false)
 
 Examples:
 ```` 
