@@ -4,5 +4,5 @@ The Mission Manager helps in spawning units in phases and organizing counter att
 
 To Execute: 
 
-`nul = [case number] spawn fw_fnc_missionManager`
+`nul = [case number] spawn fw_fnc_missionManager;`
 
