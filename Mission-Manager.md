@@ -27,6 +27,7 @@ switch (_nbr) do {
     case 2: {
 		["a2","PATROL",(selectRandom _template),["a2","AWARE","FULL"]] spawn fw_fnc_spawnTemplate; 
     };
-....````
+....
+````
 
 Spawn a Patrol in each case selecting a random template saved unit from _template array.
