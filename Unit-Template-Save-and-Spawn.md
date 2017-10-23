@@ -68,11 +68,9 @@ Parameters:
     * Patrol Zone Marker Name as String
     * Additional UPSMON Parameters as String
 
-Insertion:
-
+**Insertion:**
 *The Vehicle will drive to the Insertion Waypoint and if the vehicle does not have Weaponry all units will disembark and get passed to UPSMON.*
 
-Optional 2nd UPSMON Parameter Array:
-
+**Optional 2nd UPSMON Parameter Array:**
 *If the Vehicle has Weaponry the Crew mandatory to man keep the Vehicle Functional (Driver, Gunner, Commander) will remain in the vehicle and will be passed to UPSMON with Parameter Array 1. The Cargo of the Vehicle will split into a second group and will be passed to UPSMON with Parameter Array 2. If Array 2 is not present, the Cargo will get passed with Array 1.*
 
