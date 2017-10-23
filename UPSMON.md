@@ -1,7 +1,7 @@
 UPSMON Patrol Script is used to Control the AI. It is essential providing our signature experience. It is based on Marker Areas which resemble Patrol Zones.
 * Basic Areal Patrol Zone Marker Size: 500x500
 * Basic Patrol Unit Size: 3-6
-
+* Always on Group Leader or Vehicle Init Line (if group is inside Vehicle)
 
 # Basic Settings
 _/Mission Folder/scripts/Init_UPSMON.sqf_
@@ -12,7 +12,7 @@ _/Mission Folder/scripts/Init_UPSMON.sqf_
 * UPSMON_SURRENDER => If you do not want them surrender use UPSMON_ROGUE=100 instead
 
 # Patrol
-Always on Group Leader or Vehicle (if group is inside Vehicle)
+Always on Group Leader or Vehicle Init Line (if group is inside Vehicle)
 
 UPSMON Parameters:
 * Pointer to Leader or Vehicle => this
