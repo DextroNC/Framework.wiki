@@ -40,6 +40,7 @@ nul = [this,"p0","NOWP","RESPAWN:", 2] execVM "scripts\UPSMON.sqf";
 # Fortifying Units
 * Filling Editor placed Bunkers
 * For other AI Occupation use the Occupation Script
+* Place Group that Bunker is the closest Building
 
 UPSMON Parameters:
 * Pointer to Leader or Vehicle => this
