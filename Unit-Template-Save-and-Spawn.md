@@ -36,7 +36,9 @@ Parameters:
 * Spawn Location as String of Marker Name
 * Mode = "PATROL" as String
 * Template Number as Integer
-*
-`nul=["spawn marker name","PATROL",template number,[UPSMON PARAMETERS]] spawn fw_fnc_spawnTemplate;`
+* UPSMON Parameters (without 1st Parameters (this)) inside an Array
+  * Patrol Zone Marker Name as String
+  * Additional UPSMON Parameters as String
+* Optional: Force Waypoint Parameter as Boolean (default: false)
 
 ## Vehicle Mode
