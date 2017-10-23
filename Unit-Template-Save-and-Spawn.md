@@ -74,3 +74,11 @@ Parameters:
 **Optional 2nd UPSMON Parameter Array:**
 *If the Vehicle has Weaponry the Crew mandatory to man keep the Vehicle Functional (Driver, Gunner, Commander) will remain in the vehicle and will be passed to UPSMON with Parameter Array 1. The Cargo of the Vehicle will split into a second group and will be passed to UPSMON with Parameter Array 2. If Array 2 is not present, the Cargo will get passed with Array 1.*
 
+Examples:
+```` 
+// Default Vehicle Parameters spawning Template 9
+nul=["vs1","VEHICLE",9,["is1",false,["a1","SAFE"]]] spawn fw_fnc_spawnTemplate;
+
+// Vehicle Parameters spawning Template 11 with an mixed Vehicle and Optional Parameter for Cargo Group
+nul=["vs2","VEHICLE",11,["is2",false,["a2","SAFE"],["a2","SAFE","LIMITED","NOFOLLOW"]]] spawn fw_fnc_spawnTemplate;
+````
