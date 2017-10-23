@@ -11,6 +11,7 @@ _/Mission Folder/7R/Template/fn_spawnTemplate.sqf_
 
 * Spawns Template Group and passes it to Patrol Script
 * It has multiple Modes depeding on what you want
+* When a Marker is an Area Marker, it will select a random position within the Marker Area
 
 ## Garrison Mode
 Parameters:
