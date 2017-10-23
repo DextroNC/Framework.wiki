@@ -25,10 +25,10 @@ Parameters:
 Examples:
 ```` 
 // Equal Spreading with Rooftops over 200m Radius from Spawn Location for Template 3
-nul=["a1","GARRISON",3,200,true,true] spawn fw_fnc_spawnTemplate;
+nul=["a1","GARRISON",3,[200,true,true]] spawn fw_fnc_spawnTemplate;
 
 // Closest Building from spawn location for Template 4 without Rooftops and Equal Spreading
-nul=["a2","GARRISON",4,-1,false,false] spawn fw_fnc_spawnTemplate;
+nul=["a2","GARRISON",4,[-1,false,false]] spawn fw_fnc_spawnTemplate;
 ````
 
 ## Patrol Mode
@@ -43,5 +43,13 @@ Parameters:
 
 *Force Waypoint Parameter results in the Group receiving a Waypoint within the UPSMON Patrol Zone, without getting passed to UPSMON from the start. Once the group reaches the Waypoint (gets close to it) it will get passed to UPSMON. Goal is having them spawn away from their Patrol Zone and have them charging towards it, before getting passed to UPSMON. Used for infantry-based Counter Attacks.*
 
+Examples:
+```` 
+// Default Patrol Parameters spawning Template 5 inside the Patrol Zone which they will Patrol
+nul=["a1","PATROL",5,["a1","SAFE","LIMITED","NOFOLLOW"]] spawn fw_fnc_spawnTemplate;
+
+// Infantry Counter Attack spawned outside of Patrol Zone with forced Waypoint, using Template Unit 7
+nul=["is1","PATROL",7,["a0","AWARE","FULL"],true] spawn fw_fnc_spawnTemplate;
+````
 
 ## Vehicle Mode
