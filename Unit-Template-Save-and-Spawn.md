@@ -41,4 +41,7 @@ Parameters:
   * Additional UPSMON Parameters as String
 * Optional: Force Waypoint Parameter as Boolean (default: false)
 
+*Force Waypoint Parameter results in the Group receiving a Waypoint within the UPSMON Patrol Zone, without getting passed to UPSMON from the start. Once the group reaches the Waypoint (gets close to it) it will get passed to UPSMON. Goal is having them spawn away from their Patrol Zone and have them charging towards it, before getting passed to UPSMON. Used for infantry-based Counter Attacks.*
+
+
 ## Vehicle Mode
