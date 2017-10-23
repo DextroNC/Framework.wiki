@@ -41,7 +41,8 @@ Parameters:
   * Additional UPSMON Parameters as String
 * Optional: Force Waypoint Parameter as Boolean (default: false)
 
-*Force Waypoint Parameter results in the Group receiving a Waypoint within the UPSMON Patrol Zone, without getting passed to UPSMON from the start. Once the group reaches the Waypoint (gets close to it) it will get passed to UPSMON. Goal is having them spawn away from their Patrol Zone and have them charging towards it, before getting passed to UPSMON. Used for infantry-based Counter Attacks.*
+Force Waypoint Parameter:
+*Results in the Group receiving a Waypoint within the UPSMON Patrol Zone, without getting passed to UPSMON from the start. Once the group reaches the Waypoint (gets close to it) it will get passed to UPSMON. Goal is having them spawn away from their Patrol Zone and have them charging towards it, before getting passed to UPSMON. Used for infantry-based Counter Attacks.*
 
 Examples:
 ```` 
@@ -53,3 +54,23 @@ nul=["is1","PATROL",7,["a0","AWARE","FULL"],true] spawn fw_fnc_spawnTemplate;
 ````
 
 ## Vehicle Mode
+Parameters:
+* Spawn Location as String of Marker Name
+* Mode = "VEHICLE" as String
+* Template Number as Integer
+* Parameter Array:
+  * Insertion Waypoint Marker Name as String
+  * Limited Speed (insertion) as Boolean
+  * UPSMON Parameters (without 1st Parameters (this)) inside an Array
+    * Patrol Zone Marker Name as String
+    * Additional UPSMON Parameters as String
+  * Optional: UPSMON Parameters 2 (without 1st Parameters (this)) inside an Array
+    * Patrol Zone Marker Name as String
+    * Additional UPSMON Parameters as String
+
+Insertion:
+*The Vehicle will drive to the Insertion Waypoint and if the vehicle does not have Weaponry all units will disembark and get passed to UPSMON.*
+
+Optional 2nd UPSMON Parameter Array:
+*If the Vehicle has Weaponry the Crew mandatory to man keep the Vehicle Functional (Driver, Gunner, Commander) will remain in the vehicle and will be passed to UPSMON with Parameter Array 1. The Cargo of the Vehicle will split into a second group and will be passed to UPSMON with Parameter Array 2. If Array 2 is not present, the Cargo will get passed with Array 1.*
+
