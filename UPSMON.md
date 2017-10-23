@@ -46,6 +46,12 @@ UPSMON Parameters:
 * Patrol Zone Marker Name as String
 * Fortify Parameter => "FORTIFY"
 
+Examples:
+```` 
+// Default Fortify
+nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";
+````
+
 # Artillery
 * Activate Artillery either in Init_UPSMON or on a Trigger
 
