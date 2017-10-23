@@ -17,9 +17,10 @@ Parameters:
 * Spawn Location as String of Marker Name
 * Mode = "GARRISON" as String
 * Template Number as Integer
-* Range as Integer (-1 = only closest building)
-* Units placed on Roofs as Boolean (default: false)
-* Equal Spreading of Units as Boolean (default: false)
+* Array of Additional Parameters:
+*+ Range as Integer (-1 = only closest building)
+*+ Units placed on Roofs as Boolean (default: false)
+*+ Equal Spreading of Units as Boolean (default: false)
 
 Examples:
 ```` 
@@ -31,6 +32,11 @@ nul=["a2","GARRISON",4,-1,false,false] spawn fw_fnc_spawnTemplate;
 ````
 
 ## Patrol Mode
+Parameters:
+* Spawn Location as String of Marker Name
+* Mode = "PATROL" as String
+* Template Number as Integer
+*
 `nul=["spawn marker name","PATROL",template number,[UPSMON PARAMETERS]] spawn fw_fnc_spawnTemplate;`
 
 ## Vehicle Mode
