@@ -11,3 +11,11 @@ Parameters:
 * Optional put Units on Rooftops as Boolean (default: false)
 * Optional evenly distribution as Boolean (default: false)
 
+Examples:
+```` 
+// Closest Building with using rooftops (reference position Group Leader)
+Nul = [getPosATL this, units group this, -1, true] execVM "scripts\Zen_OccupyHouse.sqf";
+
+// 200m Range with even distribution and without using rooftops
+Nul = [getPosATL this, units group this, 200, false, true] execVM "scripts\Zen_OccupyHouse.sqf";
+````
