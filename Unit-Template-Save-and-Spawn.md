@@ -1,10 +1,10 @@
 # Save Template
 _/Mission Folder/7R/Template/fn_saveTemplate.sqf_
-1 Saves a group as a Template
-1 Each Template needs a unique Number
-1 For Infantry => Execute on Group Leader Unit Init Line `nul = [this, tempalte number] spawn fw_fnc_saveTemplate;`
-1 For Vehicles => Execute on Vehicle Init Line `nul = [this, tempalte number] spawn fw_fnc_saveTemplate;`
-1 Example: `nul = [this, 1] spawn fw_fnc_saveTemplate;` - Saves Group as Template 1
+* Saves a group as a Template
+* Each Template needs a unique Number
+* For Infantry => Execute on Group Leader Unit Init Line `nul = [this, tempalte number] spawn fw_fnc_saveTemplate;`
+* For Vehicles => Execute on Vehicle Init Line `nul = [this, tempalte number] spawn fw_fnc_saveTemplate;`
+* Example: `nul = [this, 1] spawn fw_fnc_saveTemplate;` - Saves Group as Template 1
 
 # Spawn Template
 _/Mission Folder/7R/Template/fn_spawnTemplate.sqf_
@@ -18,9 +18,9 @@ Parameters:
 * Mode = "GARRISON" as String
 * Template Number as Integer
 * Array of Additional Parameters:
-*+ Range as Integer (-1 = only closest building)
-*+ Units placed on Roofs as Boolean (default: false)
-*+ Equal Spreading of Units as Boolean (default: false)
+  * Range as Integer (-1 = only closest building)
+  * Units placed on Roofs as Boolean (default: false)
+  * Equal Spreading of Units as Boolean (default: false)
 
 Examples:
 ```` 
