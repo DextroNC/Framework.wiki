@@ -9,7 +9,7 @@ Parameters:
 * Classname as String
 * Spawn Position Object as Object
 * Optional: Unified Inventory as Boolean (default: false)
-* Optional: Pylon Details as Array [[pylon name, magazine name, forced, turret],[pylon name, magazine name, forced, turret]]
+* Optional: Pylon Details as Array `[[pylon name, magazine name, forced, turret],[pylon name, magazine name, forced, turret]]´
 
 Example:
 ````
