@@ -1,6 +1,7 @@
 _/Mission Folder/7R/Civ/fn_civSpawn.sqf_
 
 This Function allows you to spawn both Civilians and Suicide Bombers. Either execute on a Trigger Activation or in the Mission Manager.  
+
 Parameters:  
 * Zone Markername as String
 * Array of Civilian Classnames (Strings) as Array
