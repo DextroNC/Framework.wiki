@@ -25,5 +25,27 @@ this addaction ["<t color='#00FF00'>" +"Spawn 7R AW159 Armed Heavy", fw_fnc_helo
 # Vehicle Spawn
 _/Mission Folder/7R/Spawn/fn_vehicleSpawn.sqf_
 
+Used together with [addAction](https://community.bistudio.com/wiki/addAction).
 
+Allows the spawning of Vehicles, allowing a unified Inventory.
 
+Parameters:
+* Classname as String
+* Spawn Position Object as Object
+* Optional: Unified Inventory as Boolean (default: false)
+
+Example:
+````
+// vpad = landing pad invisible
+
+// Spawn Vehicle without Unified Loadout
+this addaction ["<t color='#00FF00'>" +"Spawn Vehicle", fw_fnc_vehicleSpawn,["B_T_LSV_01_armed_F",v_pad]];
+
+// Spawn Vehicle with Unified Loadout
+this addaction ["<t color='#00FF00'>" +"Spawn Vehicle", fw_fnc_vehicleSpawn,["B_T_LSV_01_armed_F",v_pad]];
+````
+
+# Unified Loadout
+_/Mission Folder/7R/VehicleCargoContent.sqf_
+
+Edit the Vehicle Cargo Content File. It will resemble the Unified Inventory Content.
