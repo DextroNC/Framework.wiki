@@ -13,10 +13,16 @@ Parameters:
 
 Example:
 ````
-// 
+// pad = landing pad invisible
+
+// UH 60 Blackhawk without Unified Inventory
+this addaction ["<t color='#00FF00'>" +"Spawn UH-60", fw_fnc_heloSpawn,["RHS_UH60",pad]];
+
+// Wildcat Heavy Version with without Unified Inventory
+this addaction ["<t color='#00FF00'>" +"Spawn 7R AW159 Armed Heavy", fw_fnc_heloSpawn,["SR_AW159_A_Black",pad,false,[["PylonRight1","PylonRack_3Rnd_LG_scalpel",true]]]]; 
 ````
 
-
+# Vehicle Spawn
 _/Mission Folder/7R/Spawn/fn_vehicleSpawn.sqf_
 
 
