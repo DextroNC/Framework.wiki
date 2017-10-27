@@ -11,3 +11,6 @@ After downloading the Framework, create a mission in the editor and save it usin
 
 Afterwards open the Mission Folder in the Explorer and paste the Framework-files into the folder.
 
+Add the composition to your profile composition folder. You can find this in your Documents/Arma 3 - Other Profiles/ProfileName.
+
+Example: C:\Users\Username\Documents\Arma 3 - Other Profiles\Dextro
