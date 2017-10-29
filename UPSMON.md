@@ -67,5 +67,5 @@ UPSMON Parameters:
 Examples:
 ```` 
 // Mortar with 5x Flare, 10x Smoke and 20x HE
-nul = [this,"[[5,10,20],150,10,5]] execVM "scripts\UPSMON.sqf";
+nul = [this,[[5,10,20],150,10,5]] execVM "scripts\UPSMON.sqf";
 ````
