@@ -72,7 +72,7 @@ nul = [this,[[5,10,20],150,10,5]] execVM
 ````
 
 # Fun Switch
-It will make the AI in the area hunt the players. This can be triggered globally and locally.
+It will make the AI in the area hunt the players (only players on the ground). This can be triggered globally and locally.
 
 _/Mission Folder/7R/Init_UPSMON.sqf_
 * UPSMON_RAMPAGE (true/false) => Global switch. To be used at the end of the mission. Local switch is preferred.
@@ -80,6 +80,6 @@ _/Mission Folder/7R/Init_UPSMON.sqf_
 
 Local Switch:
 ````
-On Trigger Activation:
+// On Trigger Activation (All OPFOR Units in Trigger Area will go on the Rampage
 nul = [thisTrigger] spawn fw_fnc_rampageArea;
 ````
