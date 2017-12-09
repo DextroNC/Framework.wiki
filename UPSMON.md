@@ -70,3 +70,16 @@ Examples:
 nul = [this,[[5,10,20],150,10,5]] execVM
 "scripts\UPSMON\MON_artillery_add.sqf";
 ````
+
+# Fun Switch
+It will make the AI in the area hunt the players. This can be triggered globally and locally.
+
+_/Mission Folder/7R/Init_UPSMON.sqf_
+* UPSMON_RAMPAGE (true/false) => Global switch. To be used at the end of the mission. Local switch is preferred.
+* UPSMON_RAMPAGE_DISTANCE = 1000; => Distance of which the AI in Rampage mode will detect players to hunt.
+
+Local Switch:
+````
+On Trigger Activation:
+nul = [thisTrigger] spawn fw_fnc_rampageArea;
+````
