@@ -16,7 +16,7 @@ _>>Attributes>>Multiplayer_
 * Lobby - Summary => Same as Overview Text (see above)
 * Lobby - EnableAI => Disable
 * Respawn => On Custom Position
-* Respawn - Ruleset => Select: ace_spectator & Show Respawn Counter
+* Respawn - Ruleset => Select: Show Respawn Counter
 * Respawn - Delay => 30 seconds
 * Respawn - Show Scoreboard => disabled
 * Respawn - Allow Manual Respawn => enabled
