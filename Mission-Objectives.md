@@ -1,9 +1,19 @@
-# Area Cleared
+# General
+This is about Triggers to verify and evaluate Mission Objectives. 
 
-![Example](https://s3.amazonaws.com/files.enjin.com/601278/Arma3/git/areaclear.png)
-* Selected side is our oposition
-* < 5 - less than 5 enemies
-* thisList - all units of activation side in trigger area
+**Note:**
+All Trigger settings which are not specifically mentioned are the default settings!
+
+
+***
+
+# Area Cleared
+**Trigger Activation:**
+_Activation: OPFOR/Independed (Faction we are fighting)_
+_Activation Type: Present_
+
+**Trigger Expression:**
+_Condition: ((count thisList) < 5)_
 
 # Destroy Objects / Kill a Person
 
