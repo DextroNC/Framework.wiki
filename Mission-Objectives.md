@@ -22,10 +22,25 @@ Comment:
 
 
 # Destroy Objects / Kill a Person
+Trigger Expression:
+* !alive target
+
+Comment:
+* target: Variable Name of Object or Unit
+* Works for Units and Objects
+* Object needs to be destructable (a lot are not)
+* Objects mostly Ammo Boxes or Vehicles
 
 # Protect Objects / Protect a Person
+Trigger Expression:
+* alive target
+
+Comment:
+* target: Variable Name of Object or Unit
+* Works for Units and Objects
 
 # Destroy Buildings
+
 
 # Incendiary Deployment
 
