@@ -1,6 +1,6 @@
 ##  Area Cleared
 
-## Destroy Objects
+## Destroy Objects / Kill a Person
 
 ## Destroy Buildings
 
