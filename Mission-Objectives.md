@@ -1,20 +1,22 @@
-##  Area Cleared
+# Area Cleared
 
-## Destroy Objects / Kill a Person
+# Destroy Objects / Kill a Person
 
-## Destroy Buildings
+# Protect Objects / Protect a Person
 
-## Incendiary Deployment
+# Destroy Buildings
 
-## Hostages at Gunpoint
+# Incendiary Deployment
 
-## HVT Arrest / Kill
+# Hostages at Gunpoint
 
-## Dogtag Collection
+# HVT Arrest / Kill
 
-## Intel Collection
+# Dogtag Collection
 
-## Investigation
+# Intel Collection
 
-## Rescue Wounded
+# Investigation
+
+# Rescue Wounded
 
