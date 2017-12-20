@@ -23,7 +23,7 @@ Comment:
 
 # Destroy Objects / Kill a Person
 Trigger Expression:
-* !alive target
+* Condition: !alive target
 
 Comment:
 * target: Variable Name of Object or Unit
@@ -33,14 +33,26 @@ Comment:
 
 # Protect Objects / Protect a Person
 Trigger Expression:
-* alive target
+* Condition: alive target
 
 Comment:
 * target: Variable Name of Object or Unit
 * Works for Units and Objects
 
 # Destroy Buildings
+Preparation:
+* Find Building ID
+** Open Debug Console in Editor (Tools>Debug Console...)
+** Enter: do3DENAction "ToggleMapIDs"
+** Local EXEC
+** Find Building ID on the Map in Editor (small numers on buildings)
 
+Trigger Expression:
+* Condition: !alive ((position thisTrigger) nearestObject 75838)
+
+Comment:
+* Example ID: 75838
+* Trigger needs at the Building location
 
 # Incendiary Deployment
 
