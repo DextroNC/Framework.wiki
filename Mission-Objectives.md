@@ -16,5 +16,5 @@
 
 ## Investigation
 
-# Rescue Wounded
+## Rescue Wounded
 
