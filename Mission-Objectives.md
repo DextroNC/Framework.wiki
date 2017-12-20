@@ -105,7 +105,7 @@ Comment:
    * Assign Variable Name (Example: vip1)
 
 Trigger Expression:
-* Condition: hvt getVariable ["ace_captives_isHandcuffed",false]
+* Condition: ((vip1 getVariable "ace_dogtags_dogtagTaken") isEqualTo vip1)
 
 # Intel Collection
 * Intel Object
