@@ -52,7 +52,7 @@ Trigger Expression:
 
 Comment:
 * Example ID: 75838
-* Trigger needs at the Building location
+* Trigger needs to be at the Building location
 
 # Incendiary Deployment
 Trigger Expression:
