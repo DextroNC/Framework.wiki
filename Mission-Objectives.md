@@ -15,6 +15,11 @@ Trigger Activation:
 Trigger Expression:
 * Condition: ((count thisList) < 5)
 
+Comment:
+* Less than 5 enemies in the Area, makes it less predictable and more realistic 
+* Zero enemies: ((count thisList) == 0)
+* All inside Trigger Size
+
 
 # Destroy Objects / Kill a Person
 
