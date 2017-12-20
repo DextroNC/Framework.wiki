@@ -8,12 +8,14 @@ All Trigger settings which are not specifically mentioned are the default settin
 ***
 
 # Area Cleared
+````
 **Trigger Activation:**
 _Activation: OPFOR/Independed (Faction we are fighting)_
 _Activation Type: Present_
 
 **Trigger Expression:**
 _Condition: ((count thisList) < 5)_
+´´´´
 
 # Destroy Objects / Kill a Person
 
