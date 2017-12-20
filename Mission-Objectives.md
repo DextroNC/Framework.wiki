@@ -42,10 +42,10 @@ Comment:
 # Destroy Buildings
 Preparation:
 * Find Building ID
-** Open Debug Console in Editor (Tools>Debug Console...)
-** Enter: do3DENAction "ToggleMapIDs"
-** Local EXEC
-** Find Building ID on the Map in Editor (small numers on buildings)
+   * Open Debug Console in Editor (Tools>Debug Console...)
+   * Enter: do3DENAction "ToggleMapIDs"
+   * Local EXEC
+   * Find Building ID on the Map in Editor (small numers on buildings)
 
 Trigger Expression:
 * Condition: !alive ((position thisTrigger) nearestObject 75838)
@@ -55,16 +55,76 @@ Comment:
 * Trigger needs at the Building location
 
 # Incendiary Deployment
+Trigger Expression:
+* Condition: count (position thisTrigger nearObjects ["rhs_ammo_an_m14_th3", 3]) > 0
+
+Comment:
+* Inendiary Grenade Classname for Inventory: "rhs_mag_an_m14_th3"
+* 3: distance from Trigger Position
 
 # Hostages at Gunpoint
+Hostages are not being engaged by Guards. Once the Trigger triggers, Hostages will be engaged by guards.
+
+Preparation:
+* Guards
+   * May place few Guards individually in Editor
+   * Group all Guards in one group
+   * Each Guard Init Line: dostop this; this setVariable ["asr_ai_exclude", true];
+* Hostages
+   * Assign Variable Name (Example: vip1)
+   * Group all Hostages in one group (Hostages side should be Civilian)
+   * Each Hostage Init Line: this disableAI "ALL";
+
+Trigger Activation:
+* Activation: AnyPlayer
+* Activation Type: Present
+
+Trigger Expression:
+* On Activation: vipGroup = createGroup resistance; {[_x] joinSilent vipGroup;} forEach [vip1,vip2,vip3];
+
+Comment:
+* Example includes 3 Hostages
+* Example assumption is Resistance faction is hostile to Guard's faction
+* Trigger: Timer Countdown advisable giving players more time
 
 # HVT Arrest / Kill
+* HVT
+   * Assign Variable Name (Example: hvt)
+   * Init Line: nul = [this,["f1","f2","f3","f4"],20,false] spawn fw_fnc_hvt;
+
+Trigger Expression:
+* Condition: hvt getVariable ["SR_HVT_Escaped",false]
+
+Comment:
+* "f1" to "f4": marker names, the path the hvt will flee
+* 20: Minimum distance from Player for HVT to surrender
+* Last Param in fw_fnc_hvt is vehicle use true/false
 
 # Dogtag Collection
+* Target
+   * Assign Variable Name (Example: vip1)
+
+Trigger Expression:
+* Condition: hvt getVariable ["ace_captives_isHandcuffed",false]
 
 # Intel Collection
+* Intel Object
+   * Assign Variable Name (Example: intel1)
+   * Init Line: nul = [this, 3, "Collecting Intel..."] spawn fw_fnc_intelAction;
+
+Trigger Expression:
+* Condition: !alive intel1
 
 # Investigation
+* Investigation Object
+   * Assign Variable Name (Example: intel1)
+   * Init Line: nul = [this, 3, "Investigating...","Investigate",true] spawn fw_fnc_intelAction;
+
+Trigger Expression:
+* Condition: intel1 getVariable ["SR_Investigated",false]
 
 # Rescue Wounded
+* Wounded
+   * Init Line: [this, true,6000,true] call ace_medical_fnc_setUnconscious;
 
+More Info: https://github.com/acemod/ACE3/issues/2816
