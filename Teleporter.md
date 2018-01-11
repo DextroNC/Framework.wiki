@@ -13,7 +13,7 @@ Parameters:
     * 1: Markername as String
     * 2: Object as Object
     * 3: Vehicle as Object
-    * 3: Positionname as String (Driver, Commander, Gunner, Cargo)
+    * 3: Positionname as String (DRIVER, COMMANDER, GUNNER, CARGO)
 
 Examples:
 ```` 
@@ -24,8 +24,8 @@ this addAction ["Teleport to Marker", fw_fnc_teleport, [1,"MARKERNAME"], 0, true
   this addAction ["Teleport to Object", fw_fnc_teleport, [2,ObjectVariableName], 0, true, true, "","",5];  
 
 // Teleport into Vehicle as Driver
-this addAction ["Teleport into Vehicle", fw_fnc_teleport, [3,VehicleObject,"Driver"], 0, true, true, "","",5];  
+this addAction ["Teleport into Vehicle", fw_fnc_teleport, [3,VehicleObject,"DRIVER"], 0, true, true, "","",5];  
 
 // Teleport into Vehicle as Gunner
-this addAction ["Teleport into Vehicle", fw_fnc_teleport, [3,VehicleObject,"Gunner"], 0, true, true, "","",5];
+this addAction ["Teleport into Vehicle", fw_fnc_teleport, [3,VehicleObject,"GUNNER"], 0, true, true, "","",5];
 ````  
