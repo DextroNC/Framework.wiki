@@ -83,3 +83,27 @@ nul=["vs1","VEHICLE",9,["is1",false,["a1","SAFE"]]] spawn fw_fnc_spawnTemplate;
 // Vehicle Parameters spawning Template 11 with an mixed Vehicle and Optional Parameter for Cargo Group
 nul=["vs2","VEHICLE",11,["is2",false,["a2","SAFE"],["a2","SAFE","LIMITED","NOFOLLOW"]]] spawn fw_fnc_spawnTemplate;
 ````
+
+
+## Air Mode
+Parameters:
+* Spawn Location as String of Marker Name
+* Mode = "PATROL" as String
+* Template Number as Integer
+* Air Parameters inside an Array
+  * Waypoint Marker Name as String
+  * Waypoint Type as String ("Move", "Loiter", "Sentry", "SAD", ...)
+  * Waypoint Bevavior as String ("SAFE", "AWARE", ...)
+  * Optional: Patrol Zone Marker as String
+
+Patrol Zone Parameter:
+*Overwrite all other settings and let the Aircraft patrol in the marker area.*
+
+Examples:
+```` 
+// Enemy on the Hunt
+nul=["a1","AIR",5,["a1","SAD","AWARE"]] spawn fw_fnc_spawnTemplate;
+
+// Air Patrol
+nul=["a1","AIR",5,["a1","SAD","AWARE","a1"]] spawn fw_fnc_spawnTemplate;
+```
