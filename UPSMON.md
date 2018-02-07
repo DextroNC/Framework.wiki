@@ -54,6 +54,9 @@ nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";
 ````
 
 # Artillery
+
+**Outdated and unreliable: Use 7R AI Artillery**
+
 * Activate Artillery either in Init_UPSMON or on a Trigger
 
 UPSMON Parameters:
