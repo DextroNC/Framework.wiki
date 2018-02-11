@@ -38,7 +38,7 @@ nul = [this,"p0","NOWP","RESPAWN:", 2] execVM "scripts\UPSMON.sqf";
 ````
 
 # Fortifying Units
-* Filling Editor placed Bunkers
+* Filling Editor placed Bunkers (USE INSTEAD: occupation script with -1 range)
 * For other AI Occupation use the Occupation Script
 * Place Group that Bunker is the closest Building
 
@@ -51,6 +51,22 @@ Examples:
 ```` 
 // Default Fortify
 nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";
+````
+
+# Overwatch
+* Unit will search for a position to overwatch the marker position (250 range)
+* Once at OW-Pos unit will enter stealth mode
+* Unit will not receive additional Waypoints, but will be able to receive/share spotted enemies and call artillery
+
+UPSMON Parameters:
+* Pointer to Leader or Vehicle => this
+* Overwatch-Marker Name as String
+* Overwatch Parameter => "OW"
+
+Examples:
+```` 
+// Default Overwatch
+nul = [this,"roadblock","OW"] execVM "scripts\UPSMON.sqf";
 ````
 
 # Artillery
