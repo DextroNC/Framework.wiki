@@ -93,7 +93,7 @@ Hostages who blow themselves up when being loaded into a vehicle if they have a 
 Preparation:
 * Hostage
     * Assign Variable Name (Example: vip1)
-    * Add Hand Grenade to inventory (Init Line: if(isServer)then{this addItem "HandGrenade";};)#
+    * Add Hand Grenade to inventory (Init Line: if(isServer)then{this addItem "HandGrenade";};)
     * Hostage Init Line: this disableAI "ALL";
 
 Trigger Condition:
