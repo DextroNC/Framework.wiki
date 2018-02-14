@@ -146,3 +146,18 @@ Trigger Expression:
    * Init Line: [this, true,6000,true] call ace_medical_fnc_setUnconscious;
 
 More Info: https://github.com/acemod/ACE3/issues/2816
+
+# Hacking
+
+Preparation:
+* Create a Trigger (size will be the Hack Area)
+* Assign Variable Name (Example: hack)
+* Ensure Laptop is available to Players
+* Add Trigger Name to Array in MissionFolder/initPlayerLocal.sqf (SR_Hack_Area = [hack];)
+
+Trigger Setup to assess success:
+* Condition: hack getVariable ["SR_Hack",0] == 100
+
+Comment:
+* Multiple Hack Areas are possible (Example: SR_Hack_Area = [hack,hack2,hack3];)
+* Example Trigger Name: hack
