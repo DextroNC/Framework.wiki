@@ -87,13 +87,31 @@ Comment:
 * Example assumption is Resistance faction is hostile to Guard's faction
 * Trigger: Timer Countdown advisable giving players more time
 
+# Hostages as hidden Hostiles
+Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory.
+
+Preparation:
+* Hostage
+    * Assign Variable Name (Example: vip1)
+    * Add Hand Grenade to inventory (Init Line: if(isServer)then{this addItem "HandGrenade";};)#
+    * Hostage Init Line: this disableAI "ALL";
+
+Trigger Condition:
+* !(vehicle vip1 == vip1)
+
+Trigger Expression:
+* if (isServer) then {"M_PG_AT" createVehicle (position vip1);};
+
+Comment:
+* Add a timer to the Trigger
+
 # HVT Arrest / Kill
 * HVT
    * Assign Variable Name (Example: hvt)
    * Init Line: nul = [this,["f1","f2","f3","f4"],20,false] spawn fw_fnc_hvt;
 
 Trigger Expression:
-* Condition: hvt getVariable ["SR_HVT_Escaped",false]
+* Condition: hvt getVariable ["SR_HVT_Escaped",false];
 
 Comment:
 * "f1" to "f4": marker names, the path the hvt will flee
