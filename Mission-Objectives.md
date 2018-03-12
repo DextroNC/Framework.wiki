@@ -111,7 +111,9 @@ Comment:
    * Init Line: nul = [this,["f1","f2","f3","f4"],20,false] spawn fw_fnc_hvt;
 
 Trigger Expression:
-* Condition: hvt getVariable ["SR_HVT_Escaped",false];
+* Condition (he escaped): hvt getVariable ["SR_HVT_Escaped",false]
+* Condition (he surrendered): hvt getVariable ["ace_captives_isSurrendering", false]
+* Condition (he has been captured): hvt getVariable ["ace_captives_isHandcuffed", false]
 
 Comment:
 * "f1" to "f4": marker names, the path the hvt will flee
