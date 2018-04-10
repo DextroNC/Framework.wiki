@@ -40,6 +40,17 @@ Don't worry if you do not see the _.git_ folder. This will only appear if you ha
 
 5. Now your framework is installed!
 
+### 2. Adding the loadouts to your mission
+
+1. As in step 2.3, locate the folder where the repository is at.
+2. Open the loadouts folder
+3. Choose which loadout folder you want to use and open it
+4. **COPY** its contents (without the TXT files) to the loadouts folder in your mission folder
+
+![](https://puu.sh/A0p4E/27ad3fa3f1.gif)
+
+5. This will be completed later on...
+
 ***
 
 **THIS PAGE IS NOT COMPLETE YET**
