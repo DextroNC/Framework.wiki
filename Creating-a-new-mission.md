@@ -1,4 +1,4 @@
-**NOTE**: make sure you synced / downloaded the latest framework version from this GitHub repository.
+**NOTE**: make sure you cloned / synced / downloaded the latest framework version from this GitHub repository.
 
 ### General notes
 - Naming convention: [7R]Mission_Name
@@ -20,8 +20,9 @@ https://puu.sh/A0nRQ/a7dbc7d90f.png
 
 1. Open Explorer and move to your _Arma 3_ folder in your _Documents_. For me it would be _C:\Users\Sigfried\Documents\Arma 3_
 2. Open the missions folder
+3. You should now see another folder with the same name as you named your mission, open it.
 
-You should now see another folder with the same name as you named your mission, open it.
+Your mission folder should contain a file called _mission.sqm_. This file holds everything you place and set in the editor. Don't change anything in that file.
 
 ![](https://puu.sh/A0ogM/a1079c343d.png)
 
@@ -32,6 +33,12 @@ You should now see another folder with the same name as you named your mission, 
 ![](https://puu.sh/A0osZ/8f56a63e11.png)
 
 Don't worry if you do not see the _.git_ folder. This will only appear if you have cloned the code using a git tool.
+
+4. Open the _Framework Files_ folder and **COPY** its contents to your Arma 3 Mission folder (see step 2).
+
+![](https://puu.sh/A0oK6/b15fca3c04.gif)
+
+5. Now your framework is installed!
 
 ***
 
