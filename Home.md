@@ -3,7 +3,7 @@ This is the Documentation for the 7th Ranger Mission Framework. Note that this i
 
 Our Framework is split over to Repositories. You need both parts to have the full set of tools.
 
-It recommends using [Notepad++](https://notepad-plus-plus.org/) and a [SQL Language Plugin](http://www.armaholic.com/page.php?id=8680).
+It recommends using [Notepad++](https://notepad-plus-plus.org/) and a [SQL Language Plugin](http://www.armaholic.com/page.php?id=8680) or [Visual Code Studio](https://code.visualstudio.com/).
 
 # How to get started
 After downloading the Framework, create a mission in the editor and save it using following naming convention:
