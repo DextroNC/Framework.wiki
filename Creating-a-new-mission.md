@@ -1,0 +1,38 @@
+**NOTE**: make sure you synced / downloaded the latest framework version from this GitHub repository.
+
+### General notes
+- Naming convention: [7R]Mission_Name
+
+### 1. Creating your mission in Arma
+To get started you have to first make a new mission in Arma by opening the editor.
+
+1. Open the Arma editor
+2. Save the mission **(use the naming convention)**
+
+**IMPORTANT: DO NOT SELECT "Binarize the Scenario File"**
+
+![](https://puu.sh/A0nRQ/a7dbc7d90f.png)
+![](https://puu.sh/A0nZX/5999f5eb74.png)
+
+https://puu.sh/A0nRQ/a7dbc7d90f.png
+
+### 2. Adding the framework to your mission
+
+1. Open Explorer and move to your _Arma 3_ folder in your _Documents_. For me it would be _C:\Users\Sigfried\Documents\Arma 3_
+2. Open the missions folder
+
+You should now see another folder with the same name as you named your mission, open it.
+
+![](https://puu.sh/A0ogM/a1079c343d.png)
+
+**NOTE:** there should also be a dot with the map name at the end. This is how Arma identifies which map you are making a mission on. So it's important you do not remove it.
+
+3. Open a new window, locate and open the folder where you downloaded this repository to. It should look like this:
+
+![](https://puu.sh/A0osZ/8f56a63e11.png)
+
+Don't worry if you do not see the _.git_ folder. This will only appear if you have cloned the code using a git tool.
+
+***
+
+**THIS PAGE IS NOT COMPLETE YET**
