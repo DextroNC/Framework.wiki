@@ -40,7 +40,19 @@ Don't worry if you do not see the _.git_ folder. This will only appear if you ha
 
 5. Now your framework is installed!
 
-### 2. Adding the loadouts to your mission
+### 3. Placing the base composition
+
+Before you continue make sure that you have installed the compositions. If not navigate to the "Installing compositions" page in the sidebar.
+
+1. Open your mission in Arma
+2. In the right sidebar click "compositions" (second from the left) or press F2.
+3. Navigate to custom (last item)
+4. Select 7R Base
+
+![](https://puu.sh/A0NxH/c866544bd3.png)
+![](https://sigfriedsimages.b-cdn.net/arma3_x64_2018-04-11_11-43-05.png)
+
+### 4. Adding the loadouts to your mission
 
 1. As in step 2.3, locate the folder where the repository is at.
 2. Open the loadouts folder
@@ -49,7 +61,16 @@ Don't worry if you do not see the _.git_ folder. This will only appear if you ha
 
 ![](https://puu.sh/A0p4E/27ad3fa3f1.gif)
 
-5. This will be completed later on...
+5. Open the TXT files from the loadout preset folder.
+   - The content in the add_action.txt file will go into the uniforms box' _init_ textarea.
+   - The content in the BigBox.txt file will go into the big box' _init_ textarea.
+
+![](https://sigfriedsimages.b-cdn.net/2018-04-11_11-49-18.gif)
+
+6. Open the _7R Equipments_ folder in the loadout presets folder
+7. Copy the sqf file to your mission's loadout folder
+8. Select the TXT file for your mission and copy its contents to the equipment box _init_ textarea
+9. Test it out in Arma.
 
 ***
 
