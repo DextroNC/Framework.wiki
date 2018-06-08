@@ -30,6 +30,7 @@ Comment:
 * Works for Units and Objects
 * Object needs to be destructable (a lot are not)
 * Objects mostly Ammo Boxes or Vehicles
+* use in editor debug console: do3DENAction "ToggleMapIDs";
 
 # Protect Objects / Protect a Person
 Trigger Expression:
