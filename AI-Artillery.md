@@ -8,7 +8,7 @@ Parameters:
 * Cooldown between Fire Missions as Integer
 
 Examples:
-```` 
+```sqf
 // Basic Mortar (execute on Mortar Vehicle Init Line):
 nul = [this, 30, 1200, 60] spawn fw_fnc_artilleryInit;
-````
+```
