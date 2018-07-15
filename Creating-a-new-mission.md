@@ -42,8 +42,6 @@ Don't worry if you do not see the _.git_ folder. This will only appear if you ha
 
 ### 3. Placing the base composition
 
-Before you continue make sure that you have installed the compositions. If not navigate to the "Installing compositions" page in the sidebar.
-
 1. Open your mission in Arma
 2. In the right sidebar click "compositions" (second from the left) or press F2.
 3. Navigate to custom (last item)
