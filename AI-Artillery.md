@@ -1,5 +1,9 @@
 # AI Artillery
-Provides Artillery Support to AI units. Integrated into the Patrol Script with that only available to units under the patrol script. It supports in theory varius different Artillery Types, although optimized for vanilla Mortars.
+nul = [Unit, Ammunition, Range, Cooldown] spawn fw_fnc_artilleryInit;
+
+Provides Artillery Support to AI units. 
+
+Integrated into the Patrol Script with that only available to units under the patrol script. It supports in theory varius different Artillery Types, although optimized for vanilla Mortars.
 
 Parameters:
 * Unit as Object 
