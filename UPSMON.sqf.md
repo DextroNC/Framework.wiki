@@ -24,19 +24,31 @@ AI Patrol Script. AI will patrol an area and will react to hostile forces spotte
 ## Examples:
 
 Default Areal Patrol
-```nul = [this,"p0","SAFE","LIMITED","NOFOLLOW"] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"p0","SAFE","LIMITED","NOFOLLOW"] execVM "scripts\UPSMON.sqf";
+```
 
 Unit waypoint for enemies to be spotted (sort of Reaction Force) respawning 2 times
-```nul = [this,"p0","NOWP","RESPAWN:", 2] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"p0","NOWP","RESPAWN:", 2] execVM "scripts\UPSMON.sqf";
+```
 
 Non Moving Unit
-```nul = [this,"p0","NOWP3"] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"p0","NOWP3"] execVM "scripts\UPSMON.sqf";
+```
 
 Default Fortify
-```nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";
+```
 
 Default Overwatch
-```nul = [this,"roadblock","OW"] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"roadblock","OW"] execVM "scripts\UPSMON.sqf";
+```
 
 Default Rampage
-```nul = [this,"p0","RP"] execVM "scripts\UPSMON.sqf";```
+```sqf
+nul = [this,"p0","RP"] execVM "scripts\UPSMON.sqf";
+```
