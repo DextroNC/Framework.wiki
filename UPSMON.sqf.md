@@ -20,3 +20,20 @@ AI Patrol Script. AI will patrol an area and will react to hostile forces spotte
 * `Fortify` as `String` - AI will seek cover like buildings or others and hold position ("FORTIFY").
 * `Overwatch` as `String` - AI will take a position overwatching the Area-Marker position which in this case can be a non-area-marker ("OW").
 * `Rampage` as `String` - AI will hunt players in proximity while being super aggressive ("RP").
+
+## Examples:
+
+Default Areal Patrol
+`nul = [this,"p0","SAFE","LIMITED","NOFOLLOW"] execVM "scripts\UPSMON.sqf";`
+
+Unit waypoint for enemies to be spotted (sort of Reaction Force) respawning 2 times
+`nul = [this,"p0","NOWP","RESPAWN:", 2] execVM "scripts\UPSMON.sqf";`
+
+Default Fortify
+`nul = [this,"p0","FORTIFY"] execVM "scripts\UPSMON.sqf";`
+
+Default Overwatch
+`nul = [this,"roadblock","OW"] execVM "scripts\UPSMON.sqf";`
+
+Default Rampage
+`nul = [this,"p0","RP"] execVM "scripts\UPSMON.sqf";`
