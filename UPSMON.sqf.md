@@ -6,7 +6,8 @@ AI Patrol Script. AI will patrol an area and will react to hostile forces spotte
 ## Parameters
 * `Leader` as `Object` - AI Group Leader.
 * `Area-Marker` as `String` - Name of the Patrol Area (only rectangle area markers work).
-Additional Optional Parameters:
+
+### Additional Optional Parameters:
 * `Behavior` as `String` - AI Behavior when out of combat ("SAFE","AWARE","COMBAT","STEALTH","CARELESS").
 * `Speed` as `String` - AI Group Speed Mode ("LIMITED","FULL").
 * `Formation` as `String` - AI Group Formation ("LINE","STAG COLUMN","COLUMN","VEE","WEDGE").
