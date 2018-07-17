@@ -12,7 +12,7 @@ Integrated into the Patrol Script with that only available to units under the pa
 * `Cooldown` - `Integer` describing time between Fire Missions 
 
 # Examples:
+Basic Mortar (execute on Mortar Vehicle Init Line):
 ```sqf
-// Basic Mortar (execute on Mortar Vehicle Init Line):
 nul = [this, 30, 1200, 60] spawn fw_fnc_artilleryInit;
 ```
