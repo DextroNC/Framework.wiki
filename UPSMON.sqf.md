@@ -21,7 +21,7 @@ AI Patrol Script. AI will patrol an area and will react to hostile forces spotte
 * `Overwatch` as `String` - AI will take a position overwatching the Area-Marker position which in this case can be a non-area-marker ("OW").
 * `Rampage` as `String` - AI will hunt players in proximity while being super aggressive ("RP").
 
-## Examples:
+## Examples
 
 Default Areal Patrol
 ```sqf
