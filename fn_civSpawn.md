@@ -1,4 +1,4 @@
-_/Mission Folder/7R/Civ/fn_civSpawn.sqf_
+nul = [Zone,[Classnames],Count,SuicideBombers,SleeperBomber,SleeperShooter] spawn fw_fnc_civSpawn;
 
 This Function allows you to spawn both Civilians and Suicide Bombers. Either execute on a Trigger Activation or in the Mission Manager.  
 Civilians will randomly do one out of following three things: Patrol randomly in the Zone, idle nearby of a road or randomly idle inside a building.  
