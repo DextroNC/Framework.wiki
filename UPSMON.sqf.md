@@ -1,11 +1,11 @@
-nul = [this,"Marker","Parameters"] execVM "scripts\UPSMON.sqf";
+nul = [Unit,Zone,"Parameters"] execVM "scripts\UPSMON.sqf";
 
 ## Description
 AI Patrol Script. AI will patrol an area and will react to hostile forces spotted by other AI-units.
 
 ## Parameters
 * `Leader` as `Object` - AI Group Leader.
-* `Area-Marker` as `String` - Name of the Patrol Area (only rectangle area markers work).
+* `Zone` as `String` - Name of the Patrol Area (rectangle Area-Marker Name).
 
 ### Additional Optional Parameters:
 * `Behavior` as `String` - AI Behavior when out of combat ("SAFE","AWARE","COMBAT","STEALTH","CARELESS").
