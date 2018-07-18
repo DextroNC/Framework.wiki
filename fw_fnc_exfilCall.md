@@ -3,7 +3,7 @@ nul = [PickUp, Spawn, Type, Callsign, Delay, DropOff] spawn fw_fnc_exfilCall
 ## Description
 Spawns a Helicopter on playerSide which will fly to a pick-up-point and wait until players tell him to lift off. If present it will fly to the DropOff point, land and unload all players, otherwise it will fly to the Spawn and it will be deleted.
 
-! Note only one Helicopter can be called at a time. It requires `ExfilHelolock = false;` to start which it will set to `true` during its run. Allowing only one working at a time. !
+_! Note only one Helicopter can be called at a time. It requires `ExfilHelolock = false;` to start which it will set to `true` during its run. Allowing only one working at a time. !_
 
 ## Parameters
 * `Target` as `String` - Pick up Location (Markername).
