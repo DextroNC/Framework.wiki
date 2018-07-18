@@ -12,7 +12,7 @@ Integrated into the Patrol Script with that only available to units under the pa
 * `Cooldown` as `Integer` - Delay between fire-missions.
 * Optional (default: false): `FlareOnly` as `Boolean` - Mortar will only fire Flares.
 
-## Examples:
+## Examples
 Basic Mortar (execute on Mortar Vehicle Init Line):
 ```sqf
 nul = [this, 30, 1200, 60] spawn fw_fnc_artilleryInit;
