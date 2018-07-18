@@ -1,23 +1,34 @@
 nul = [Zone,[Classnames],Count,SuicideBombers,SleeperBomber,SleeperShooter] spawn fw_fnc_civSpawn;
 
-This Function allows you to spawn both Civilians and Suicide Bombers. Either execute on a Trigger Activation or in the Mission Manager.  
-Civilians will randomly do one out of following three things: Patrol randomly in the Zone, idle nearby of a road or randomly idle inside a building.  
-Suicide Bombers will patrol until a player is close, then they will charge them, shout and blow up.
+## Description
+Spawns Civilians in an Area which will randomly patrol, occupy buildings or stand nearby roads. Further it allows to spawn in addition Suicide Bombers and Sleepers. Sleepers are Civilians which under conditions will turn hostile.
 
-Parameters:
-* Zone Markername as String
-* Array of Civilian Classnames (Strings) as Array
-* Amount of Civilians as Integer
-* Optional: Amount of Suicide Bombers as Integer (default:0)
+## Parameters
+* `Zone` as `String` - Zone in which civilians spawn and operate (rectangle Area-Marker Name).
+* `Classnames` as `Array of Strings` - Classnames of civilians on which the script randomly draws.
+* `Count` as `Integer` - Amount of Civilians spawned ("real" Civilians only).
+* Optional (default: 0): `SuicideBombers` as `Integer` - Amount of Suicide Bombers spawned in the area.
+* Optional (default: 0): `SleeperBomber` as `Integer` - Amount of Sleeper Bombers spawned in the area.
+* Optional (default: 0): `SleeperShooter` as `Integer` - Amount of Sleeper Shooters spawned in the area.
 
-Example:  
+## Examples  
+
+Only Civilians 7 in an Area:
+````sqf
+nul = ["p0",["LOP_CHR_Civ_Tak"],7] spawn fw_fnc_civSpawn;
 ````
-// 10 Civilians without Suicide Bombers
-nul=["a0",["CivilianClassname_01","CivilianClassname_02","CivilianClassname_03"],10] spawn fw_fnc_civSpawn;
 
-// 12 Civilians and 2 Suicide Bombers
-nul=["a1",["CivilianClassname_01","CivilianClassname_02","CivilianClassname_03"],8,2] spawn fw_fnc_civSpawn;
+5 Civilians and 2 Suicide Bombers in an Area:
+````sqf
+nul = ["p0",["LOP_CHR_Civ_Tak"],5,2] spawn fw_fnc_civSpawn;
 ````
+
+9 Civilians and 0 Suicide Bombers, but 1 Sleeper each in an Area:
+````sqf
+nul = ["p0",["LOP_CHR_Civ_Tak"],9,0,1,1] spawn fw_fnc_civSpawn;
+````
+
+
 
 
 
