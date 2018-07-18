@@ -9,10 +9,10 @@ Vehicles will be repaired, refueled and rearmed.
 
 ## Examples
 Trigger Condition:
-````sql
+````sqf
 player == driver (objectParent player) && vehicle player in thisList	
 ````
 Trigger OnActivation:
-````sql
+````sqf
 nul = [player,thisTrigger] spawn fw_fnc_repairStation;
 ````
