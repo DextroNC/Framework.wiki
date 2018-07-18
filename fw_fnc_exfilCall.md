@@ -15,4 +15,6 @@ _! Note only one Helicopter can be called at a time. It requires `ExfilHelolock 
 
 ## Examples
 Simple Call:
-
+````sqf
+nul = ["EXFIL", "STARTSPAWN", "RHS_UH60M", "Rodeo 2-1", 0] spawn fw_fnc_exfilCall;
+````
