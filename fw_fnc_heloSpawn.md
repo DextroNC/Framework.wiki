@@ -17,7 +17,7 @@ Allows spawning a Helicopter at a Pad. Before spawning the Pad will be cleared.
 ** `turret` as `Integer`
 
 ## Examples
-Default (addAction Color Green):
+Default (addAction on Terminal init line with addAction text being Color Green):
 ````sqf
 this addaction ["<t color='#00FF00'>" +"Spawn UH60", fw_fnc_heloSpawn,["RHS_UH60M",pad]];
 ````
