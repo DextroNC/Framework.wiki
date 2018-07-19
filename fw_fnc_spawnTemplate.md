@@ -48,3 +48,39 @@ _! Note that the Mode you select often comes with different Parameters and Funct
    * Optional: `PatrolZone` as `String` - This will make the Aircraft Patrol an area and overwrite WaypointType and Behavior (Markername).
 
 ## Examples
+### Patrol Mode
+Default Patrol Parameters spawning Template 5 inside the Patrol Zone which they will Patrol:
+````sqf
+nul=["a1","PATROL",5,["a1","SAFE","LIMITED","NOFOLLOW"]] spawn fw_fnc_spawnTemplate;
+````
+Infantry Counter Attack spawned outside of Patrol Zone with forced Waypoint, using Template Unit 7:
+````sqf
+nul=["is1","PATROL",7,["a0","AWARE","FULL"],true] spawn fw_fnc_spawnTemplate;
+````
+### Garrison Mode
+Equal Spreading with Rooftops over 200m Radius from Spawn Location for Template 3:
+````sqf
+nul=["a1","GARRISON",3,[200,true,true]] spawn fw_fnc_spawnTemplate;
+````
+Closest Building from spawn location for Template 4 without Rooftops and Equal Spreading:
+````sqf
+nul=["a2","GARRISON",4,[-1,false,false]] spawn fw_fnc_spawnTemplate;
+````
+### Vehicle Mode
+Default Vehicle Parameters spawning Template 9:
+````sqf
+nul=["vs1","VEHICLE",9,["is1",false,["a1","SAFE"]]] spawn fw_fnc_spawnTemplate;
+````
+Vehicle Parameters spawning Template 11 with an mixed Vehicle and Optional Parameter for Cargo Group:
+````sqf
+nul=["vs2","VEHICLE",11,["is2",false,["a2","SAFE"],["a2","SAFE","LIMITED","NOFOLLOW"]]] spawn fw_fnc_spawnTemplate;
+````
+### Air Mode
+Enemy on the Hunt:
+````sqf
+nul=["a1","AIR",5,["a1","SAD","AWARE"]] spawn fw_fnc_spawnTemplate;
+````
+Air Patrol:
+````sqf
+nul=["a1","AIR",5,["a1","SAD","AWARE","a1"]] spawn fw_fnc_spawnTemplate;
+````
