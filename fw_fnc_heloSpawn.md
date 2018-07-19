@@ -11,10 +11,10 @@ Allows spawning a Helicopter at a Pad. Before spawning the Pad will be cleared.
 * `Pad` as `Object` - Helipad on which the Helicopter will spawn.
 * Optional (default: false): `Cargo` as `Bool` - If true it will receive the Cargo from `7R\VehicleCargoContent.sqf`.
 * Optional: `PylonArray` as `Array` - [Check BIS Wiki](https://community.bistudio.com/wiki/setPylonLoadOut)
-** `pylonNameIndex` as `String`
-** `magazineName` as `String`
-** `forced` as `Bool`
-** `turret` as `Integer`
+   * `pylonNameIndex` as `String`
+   * `magazineName` as `String`
+   * `forced` as `Bool`
+   * `turret` as `Integer`
 
 ## Examples
 Default (addAction on Terminal init line with addAction text being Color Green):
