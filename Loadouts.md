@@ -40,8 +40,8 @@ Loadout with silenced weapons.
 ### Firearms
 | Weapon type  | Weapons | Notes |
 | ------------ | ----------- | ----------- |
-| Primary rifle | HK416 | Surpressor, IR Laser / Flashlight |
-| Sidearm | FNP45 | Surpressor, Flashlight, Red dot sight |
+| Primary rifle | HK416 | Suppressor, IR Laser / Flashlight |
+| Sidearm | FNP45 | Suppressor, Flashlight, Red dot sight |
 | Light AT | M72A7 | |
 | Medium AT | M3 MAAWS | |
 | AR | M249 (Mk 46 Mod 0) | IR Laser |
