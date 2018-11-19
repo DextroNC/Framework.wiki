@@ -155,7 +155,7 @@ More Info: https://github.com/acemod/ACE3/issues/2816
 Preparation:
 * Create a Trigger (size will be the Hack Area)
 * Assign Variable Name (Example: hack)
-* Ensure Laptop is available to Players
+* Ensure Laptop is available to Players (classname = "ARP_Objects_Laptop_M")
 * Add Trigger Name to Array in MissionFolder/initPlayerLocal.sqf (SR_Hack_Area = [hack];)
 
 Trigger Setup to assess success:
