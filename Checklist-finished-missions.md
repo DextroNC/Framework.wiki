@@ -2,6 +2,7 @@ A general purpose checklist before giving a mission for review or uploading it t
 
 * The entire task structure works. Tasks create, complete, fail and change when the right conditions are met.
 * Every case in the missionmanager is tested and confirmed to trigger at the right time and spawn every enemy at the right position (test every case thoroughly!).
+* Make sure it is impossible to see any enemies spawn troughout the entire mission.
 * A briefing is present including the friendly forces, enemy forces, insertion method, **reinsertion method**, means of movement and any special mission specific gear necessary (laptops, explosives, incendiary grenades, rally tents, parachutes, EOD loadout, etc).
 * A mission area is marked using the AO Marker composition and a "cover map" module (found under systems).
 * Check the number of avaidable supply drops, artillery rounds, CAS rounds and fortification supplies in the 7R/fn_systemInit.sqf file.
