@@ -51,34 +51,34 @@ _/Mission Folder/7R/fn_systemInit.sqf_
 
 The fn_systemInit allows you to set 7R Framework Mission Parameters. This sections will explain the various parameters and their function.
 
-**SR_Night (Bool)**
+**SR_Night (Bool)** - 
 If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false)
 
-**SR_Camo_Coef (Float between 0 and 1)**
+**SR_Camo_Coef (Float between 0 and 1)** - 
 If SR_Night is true it will reduce the camoflage coefficient of all standard infantry units enabling the AI to spot them easier especially during low light conditions. This feature is meant to compensate for the AI unlike the players not having NVGs. (Default: 0.75)
 
-**ace_medical_poisonKit**
+**ace_medical_poisonKit** - 
 If true players receive one atropine upon equipping a gasmask for the first time during a life (Default: true).
 
-**ace_medical_gasMask (Classname as String)**
+**ace_medical_gasMask (Classname as String)** - 
 Classname for the Gaskmask faceware, please only use gasmask models for immersion (Default: "Mask_M50").
 
-**ExfilHelolock (Bool)**
+**ExfilHelolock (Bool)** - 
 If true it locks the Exfil helicopter e.g. it will not be available (Default: false).
 
-**ReifLock (Bool)**
+**ReifLock (Bool)** - 
 If true it locks the Reinf helicopter, e.g. they will not be available (Default: false).
 
-**SupplyDropAmmo (Integer)**
+**SupplyDropAmmo (Integer)** - 
 Amount of Supply Drops available. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design.
 
-**ArtilleryCallAmmo (Integer)**
+**ArtilleryCallAmmo (Integer)** - 
 Amount of Artillery Sheels available for support calls. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design.
 
-**CASCallAmmo (Integer)**
+**CASCallAmmo (Integer)** - 
 Amount of CAS Strikes available for support calls. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design.
 
-**ace_trenches_trenchSupplies (Integer)**
+**ace_trenches_trenchSupplies (Integer)** - 
 Amount of Construction Resources available for players. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design. Fortification Supply Drop can be called by players, once claimed it will add 100 resources for the players.
 
 **Additional Variable Init:**
