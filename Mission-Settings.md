@@ -79,7 +79,7 @@ Amount of Artillery Sheels available for support calls. Variable can be change d
 Amount of CAS Strikes available for support calls. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design.
 
 **ace_trenches_trenchSupplies (Integer)** - 
-Amount of Construction Resources available for players. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design. Fortification Supply Drop can be called by players, once claimed it will add 100 resources for the players.
+Amount of Construction Resources available for players. Variable can be change during the mission, ensure synchronizing the value on all clients and the server. Highly recommend to adjust it based on your mission design. Fortification Supply Drop can be called by players, once claimed it will add 100 resources for the players. More information can be found [here](https://github.com/DextroNC/Framework/wiki/Fortication-System).
 
 **Additional Variable Init:**
 
