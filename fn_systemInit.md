@@ -1,1 +1,1 @@
-wip
+For further details please go to [Mission Settings](https://github.com/DextroNC/Framework/wiki/Mission-Settings#framework-settings).
