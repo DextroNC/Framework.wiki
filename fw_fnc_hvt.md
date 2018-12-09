@@ -17,9 +17,9 @@ This can be used on a trigger to evaluate weither the HVT succesfully fled (`hvt
 ## Examples
 Default without Vehicles (HVT init line):
 ````sqf
-nul = [this, ["f1","f2","f3","f4"]] spawn fw_fnc_hvt;
+nul = [this, ["f1","f2","f3","f4"],20] spawn fw_fnc_hvt;
 ````
 Default with Vehicles (HVT init line):
 ````sqf
-nul = [this, ["f1","f2","f3","f4"],true] spawn fw_fnc_hvt;
+nul = [this, ["f1","f2","f3","f4"],20,true] spawn fw_fnc_hvt;
 ````
