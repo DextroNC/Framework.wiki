@@ -51,11 +51,13 @@ _/Mission Folder/7R/fn_systemInit.sqf_
 
 The fn_systemInit allows you to set 7R Framework Mission Parameters. This sections will explain the various parameters and their function.
 
+** SR_Unit_Cap(Integer)** - Cap of AI units allowed on the field. If unit count exceeds cap, no units will be spawned (Default: 200).
+
 **SR_Night (Bool)** - 
-If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false)
+If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false).
 
 **SR_Camo_Coef (Float between 0 and 1)** - 
-If SR_Night is true it will reduce the camoflage coefficient of all standard infantry units enabling the AI to spot them easier especially during low light conditions. This feature is meant to compensate for the AI unlike the players not having NVGs. (Default: 0.75)
+If SR_Night is true it will reduce the camoflage coefficient of all standard infantry units enabling the AI to spot them easier especially during low light conditions. This feature is meant to compensate for the AI unlike the players not having NVGs (Default: 0.75).
 
 **ace_medical_poisonKit** - 
 If true players receive one atropine upon equipping a gasmask for the first time during a life (Default: true).
