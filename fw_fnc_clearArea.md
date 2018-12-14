@@ -1,4 +1,4 @@
-nul = [_trigger,[_excludedUnits]] spawn fw_fnc_clearArea;
+nul = [Trigger,Excluded Units] spawn fw_fnc_clearArea;
 
 ## Description
 Deletes all AI from an the area of a trigger excluding the units given in an optional array and players.
