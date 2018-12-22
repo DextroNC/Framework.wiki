@@ -55,6 +55,17 @@ Comment:
 * Example ID: 75838
 * Trigger needs to be at the Building location
 
+**Alternate Solution:**
+
+Preparation:
+* Place a trigger near the building (hardcoded max range for nearestObject is 50 in 3d space)
+
+Trigger Expression:
+* Condition: !alive nearestObject [thisTrigger,"Building"]
+
+Comment:
+* You might have to remove the "Building" parameter from the nearestObject command when the building you are targeting is not actually classified as a building, in these szenarios you need to find the class type of the object. This should not be used without the class type parameter.
+
 # Incendiary Deployment
 Trigger Expression:
 * Condition: count (position thisTrigger nearObjects ["rhs_ammo_an_m14_th3", 3]) > 0
