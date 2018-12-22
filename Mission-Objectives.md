@@ -42,18 +42,14 @@ Comment:
 
 # Destroy Buildings
 Preparation:
-* Find Building ID
-   * Open Debug Console in Editor (Tools>Debug Console...)
-   * Enter: do3DENAction "ToggleMapIDs"
-   * Local EXEC
-   * Find Building ID on the Map in Editor (small numers on buildings)
+* Place a game logic object (under systems -> logic entities) near the building.
+* Game logic init box: building = nearestObject [this,"Building"]
 
 Trigger Expression:
-* Condition: !alive ((position thisTrigger) nearestObject 75838)
+* Condition: !alive building
 
 Comment:
-* Example ID: 75838
-* Trigger needs to be at the Building location
+* You might have to remove the "Building" parameter from the nearestObject command when the building you are targeting is not actually classified as a building.
 
 # Incendiary Deployment
 Trigger Expression:
