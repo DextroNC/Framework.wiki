@@ -11,7 +11,7 @@ _! Note only one Helicopter can be called at a time. It requires `RecoverLock= f
 * `Type` as `String` - Classname of the Helicopter.
 * `Callsign` as `String` - Callsign for the Helicopter Group.
 * `Delay` as `Integer` - Additional delay between Execution and Helicopter spawn.
-* Optional (default: 600): `GroundTime` as `Integer` - Maximum Time before Helicopter will lift off automatically.
+* Optional (default: 240): `GroundTime` as `Integer` - Maximum Time before Helicopter will lift off automatically.
 
 ## Examples
 Simple Call:
