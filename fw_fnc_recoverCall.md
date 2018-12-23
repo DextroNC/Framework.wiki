@@ -18,3 +18,15 @@ Simple Call:
 ````sqf
 nul = ["Recover", "STARTSPAWN", "RHS_UH60M_ESSS", "Guardian 1-1", 0] spawn fw_fnc_recoverCall;
 ````
+
+## Practical Usage
+* Create a Pick up Location Marker (e.g. name `pickup`)
+* Create a Area Trigger to allow calling a Recover Helicopter (e.g. variable name `pick_area`)
+initPlayerLocal.sqf
+````sqf
+_condition= {(leader player == player) && player inArea pick_area};
+
+_selfaction = ["7R_EZ","Call Recover","",{nul = ["pickup", "STARTSPAWN", "RHS_UH60M_ESSS", "Guardian 1-1", 0,90] spawn fw_fnc_recoverCall;},_condition] call ace_interact_menu_fnc_createAction;
+[(typeOf player), 1, ["ACE_SelfActions", "7R_Header"], _selfaction ] call ace_interact_menu_fnc_addActionToClass;
+
+````
