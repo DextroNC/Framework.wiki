@@ -5,11 +5,14 @@ Our Framework is split over to Repositories. You need both parts to have the ful
 
 It recommends using [Visual Studio Code](https://code.visualstudio.com/) or [Notepad++](https://notepad-plus-plus.org/) and a [SQF Language Plugin](http://www.armaholic.com/page.php?id=8680).
 
-# How to get started
-After downloading the Framework, create a mission in the editor and save it using following naming convention:
-[7R]Mission_Name
+## Installing the compositions
 
-Afterwards open the Mission Folder in the Explorer and paste the Framework-files into the folder.
+Copy the `Compositions` folder to your Arma 3 Documents folder. `C:\Users\YourWindowsUsername\Documents\Arma 3`
+
+![Something's broken, cuz this image isn't loading. It's just an image. Nothing special](https://sigfriedsimages.b-cdn.net/explorer_2019-01-21_20-17-54.png)
+
+
+**Some people may have to do this:**
 
 Add the composition to your profile composition folder. You can find this in your Documents/Arma 3 - Other Profiles/ProfileName.
 
