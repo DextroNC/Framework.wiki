@@ -53,6 +53,12 @@ The fn_systemInit allows you to set 7R Framework Mission Parameters. This sectio
 
 ** SR_Unit_Cap(Integer)** - Cap of AI units allowed on the field. If unit count exceeds cap, no units will be spawned (Default: 200).
 
+**SR_AI_removeNVG (Bool)** - 
+If true it removes all NVGs from AI units spawned by fw_fnc_spawnTemplate (Defaul: false).
+
+** SR_AI_addFlashlight (Bool)** -
+If true it adds a flashlight to the guns of AI spawned by fw_fnc_spawnTemplate, requires SR_AI_removeNVG = true (Default: false).
+
 **SR_Night (Bool)** - 
 If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false).
 
