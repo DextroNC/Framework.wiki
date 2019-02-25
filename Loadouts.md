@@ -2,6 +2,12 @@ This page describes the different loadouts we have.
 
 WIP, please add to this page.
 
+# Tiers
+
+T3 is basic military gear
+T2 is more advanced gear () incl UAV etc.)
+T1 is special froces gear
+
 # Contents
 * [Loadouts](#Loadouts)
   * [US Marines](#US-Marines)
