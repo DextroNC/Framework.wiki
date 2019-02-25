@@ -4,9 +4,9 @@ WIP, please add to this page.
 
 # Tiers
 
-T3 is basic military gear
-T2 is more advanced gear () incl UAV etc.)
-T1 is special froces gear
+* T3 is basic military gear
+* T2 is more advanced gear () incl UAV etc.)
+* T1 is special froces gear
 
 # Contents
 * [Loadouts](#Loadouts)
