@@ -9,7 +9,7 @@ Allows spawning a Vehicle at a Pad. Before spawning the Pad will be cleared.
 * `ID` as `Integer` - Automatically passed when executed with [addAction](https://community.bistudio.com/wiki/addAction).
 * `Type` as `String` - Classname of the Vehicle.
 * `Pad` as `Object` - Pad the Vehicle is spawned at.
-* Optional (default: false): `Cargo` as `Bool` - If true it will receive the Cargo from `7R\VehicleCargoContent.sqf`.
+* Optional (default: 0): `Cargo` as `Integer` - deploys case from vehicle loadout file `loadouts\VehicleCargoContent.sqf`.
 
 ## Examples
 Default (addAction on Terminal init line):
