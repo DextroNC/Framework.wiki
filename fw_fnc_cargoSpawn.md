@@ -4,7 +4,7 @@ nul = [Mode,Pad] spawn fw_fnc_cargoSpawn;
 Spawns a Support Box at the Pad.
 
 ## Parameters
-* `Mode` as `Integer` - based on contents of `loadouts\upplyDropContent.sqf`.
+* `Mode` as `Integer` - based on cases in `loadouts\upplyDropContent.sqf`.
 * `Pad` as `Object` - Helipad which serves as the Spawn Location.
 
 ## Examples
