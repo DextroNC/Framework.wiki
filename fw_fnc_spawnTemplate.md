@@ -11,7 +11,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `Mode` as `String` - "PATROL"
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array` - [UPSMON Parameters](https://github.com/DextroNC/Framework/wiki/UPSMON.sqf#parameters) without `Leader`
-   * UPSMON `Zone`
+   * UPSMON `Zone` (an area object)
    * UPSMON `Additional Parameters`
 
 ### Garrison Mode
