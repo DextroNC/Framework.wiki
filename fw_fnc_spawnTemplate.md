@@ -20,8 +20,6 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array` - [Zen_OccupyHouse Parameters](https://github.com/DextroNC/Framework/wiki/Zen_OccupyHouse.sqf#parameters) without `Position` and `Units`
    * Zen_OccupyHouse `Radius`
-   * Zen_OccupyHouse `Roofs`
-   * Zen_OccupyHouse `EvenDistribution`
 
 ### Vehicle Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
