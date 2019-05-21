@@ -10,8 +10,8 @@ Adds a Unit to the Patrol Module and based on the Parameters provided.
 * Optional: `Parameters` - Optional Parameters which are determined by the Mode. Some Modes do not have additional Parameters.
 
 ## Patrol Modes
-Mode "P" - Unit will Patrol in the provided Area (`Zone`).
-Mode "R" - Unit will rush to its first waypoint in the Area (`Zone`), afterwards it transfers into Mode "P" automatically.
+Mode "P" - Unit will Patrol in the provided Area (`Zone`).    
+Mode "R" - Unit will rush to its first waypoint in the Area (`Zone`), afterwards it transfers into Mode "P" automatically.    
 Mode "G" - Unit will move to a random position in the Area (`Zone`) and will search for and occupy nearby buildings.
 Mode "H" - Unit will move to a random position in the Area (`Zone`) and hold.
 Mode "RP" - Unit will enter Rampage Mode and hunt nearby players.
