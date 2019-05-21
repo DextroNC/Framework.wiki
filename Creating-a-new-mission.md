@@ -66,7 +66,7 @@ Don't worry if you do not see the _.git_ folder. This will only appear if you ha
 ![](https://sigfriedsimages.b-cdn.net/2018-04-11_11-49-18.gif)
 
 6. Open the _7R Equipments_ folder in the loadout presets folder
-7. Copy the sqf file to your mission's loadout folder
+7. Copy the 7R_EQ.sqf file to your mission's loadout folder
 8. Select the TXT file for your mission and copy its contents to the equipment box _init_ textarea
 9. Test it out in Arma.
 
