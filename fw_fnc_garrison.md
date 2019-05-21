@@ -1,4 +1,4 @@
-nul = [Position,[Units],Radius,Mode] spawn fw_fnc_garrison;
+nul = [Position,Units,Radius,Mode] spawn fw_fnc_garrison;
 
 ## Description
 Makes the units garrison random buildings within the given radius.
