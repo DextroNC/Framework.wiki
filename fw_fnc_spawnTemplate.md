@@ -10,7 +10,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "PATROL"
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
-* `ParameterArray` as `Array` - [UPSMON Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader`
+* `ParameterArray` as `Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader`
    * `Zone` (an area object)
    * `Mode`
    * `Parameters`
@@ -19,7 +19,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "GARRISON"
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
-* `ParameterArray` as `Array` - [https://github.com/DextroNC/Framework/wiki/fw_fnc_garrison#parameters) without `Position` and `Units`
+* `ParameterArray` as `Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_garrison#parameters) without `Position` and `Units`
    * `Radius`
    * `Optional: Mode`
 
@@ -30,7 +30,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `ParameterArray` as `Array`
    * `Waypoint` as `String` - Vehicle will drive to Waypoint, dismount and will get passed to UPSMON.
    * `LimitedSpeed` as `Bool` - Vehicle will drive to Waypoint at limited Speed.
-   * `Patrol Array` - [UPSMON Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader` this will apply for the entire crew on an unarmed vehicle and the Cargo on an armed vehicle.
+   * `Patrol Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader` this will apply for the entire crew on an unarmed vehicle and the Cargo on an armed vehicle.
       * `Zone`
       * `Mode`
       * `Optional: Parameters`
