@@ -1,7 +1,7 @@
 nul = [Spawn, Mode, TemplateNumber, [Parameters depending on mode],[Parameters depending on mode]] spawn fw_fnc_spawnTemplate;
 
 ## Description
-Spawns a saved template with Various parameters passing it into UPSMON.
+Spawns a saved template with Various parameters passing it into our Patrol Script.
 
 _! Note that the Mode you select often comes with different Parameters and Functions !_
 
@@ -28,7 +28,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `Mode` as `String` - "VEHICLE"
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array`
-   * `Waypoint` as `String` - Vehicle will drive to Waypoint, dismount and will get passed to UPSMON.
+   * `Waypoint` as `String` - Vehicle will drive to Waypoint, dismount and will get passed to our Patrol Script.
    * `LimitedSpeed` as `Bool` - Vehicle will drive to Waypoint at limited Speed.
    * `Patrol Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader` this will apply for the entire crew on an unarmed vehicle and the Cargo on an armed vehicle.
       * `Zone`
