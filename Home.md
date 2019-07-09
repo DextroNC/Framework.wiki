@@ -5,6 +5,8 @@ Our Framework is split over to Repositories. You need both parts to have the ful
 
 It recommends using [Visual Studio Code](https://code.visualstudio.com/) or [Notepad++](https://notepad-plus-plus.org/) and a [SQF Language Plugin](http://www.armaholic.com/page.php?id=8680).
 
+For using git, it is recommended to use [Git Bash](https://gitforwindows.org/).
+
 ## Installing the compositions
 
 Copy the `Compositions` folder to your Arma 3 Documents folder. `C:\Users\YourWindowsUsername\Documents\Arma 3`
