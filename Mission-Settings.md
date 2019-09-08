@@ -51,13 +51,17 @@ _/Mission Folder/7R/fn_systemInit.sqf_
 
 The fn_systemInit allows you to set 7R Framework Mission Parameters. This sections will explain the various parameters and their function.
 
-** SR_Unit_Cap(Integer)** - Cap of AI units allowed on the field. If unit count exceeds cap, no units will be spawned (Default: 200).
+**SR_Unit_Cap (Integer)** - Cap of AI units allowed on the field. If unit count exceeds cap, no units will be spawned (Default: 200).
+
+**SR_AI_NVG (STRING)** - Classname of NVG item to be equipped to all AI.
 
 **SR_AI_removeNVG (Bool)** - 
-If true it removes all NVGs from AI units spawned by fw_fnc_spawnTemplate (Defaul: false).
+If true it removes all NVGs from AI units spawned by fw_fnc_spawnTemplate (Defaul: "" e.g. no NVG added).
 
 **SR_AI_addFlashlight (Bool)** -
 If true it adds a flashlight to the guns of AI spawned by fw_fnc_spawnTemplate, requires SR_AI_removeNVG = true (Default: false).
+
+**SR_AI_forceFlashlight (BOOL)** - Force turn flashlight of AI on (Default: false).
 
 **SR_Night (Bool)** - 
 If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false).
@@ -70,6 +74,8 @@ If true players receive one atropine upon equipping a gasmask for the first time
 
 **ace_medical_gasMask (Classname as String)** - 
 Classname for the Gaskmask faceware, please only use gasmask models for immersion (Default: "Mask_M50").
+
+**SR_Vehicle_Drop (ARRAY)** - Array for dynamic vehicle drop (["diplay text","classname",vehicle loadout number]). 
 
 **ExfilHelolock (Bool)** - 
 If true it locks the Exfil helicopter e.g. it will not be available (Default: false).
