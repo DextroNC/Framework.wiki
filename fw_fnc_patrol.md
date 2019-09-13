@@ -20,21 +20,21 @@ Adds a Unit to the Patrol Module and based on the Parameters provided.
 
 Mode "P" - Patrol (Init Line Leader):
 ````sqf
-nul = ["p0",this] spawn fw_fnc_patrol;
+nul = ["this",p0] spawn fw_fnc_patrol;
 ````
 Alternate:
 ````sqf
-nul = ["p0",this,"P"] spawn fw_fnc_patrol;
+nul = [this ,"p0","P"] spawn fw_fnc_patrol;
 ````
 
 Mode "R" - Patrol (Init Line Leader):
 ````sqf
-nul = ["p0",this,"R"] spawn fw_fnc_patrol;
+nul = ["this",p0,"R"] spawn fw_fnc_patrol;
 ````
 
 Mode "RP" - Patrol (Init Line Leader):
 ````sqf
-nul = ["p0",this,"RP"] spawn fw_fnc_patrol;
+nul = ["this",p0,"RP"] spawn fw_fnc_patrol;
 ````
 
 
