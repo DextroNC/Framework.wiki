@@ -11,6 +11,6 @@ A general purpose checklist before giving a mission for review or uploading it t
 * Call in a supply drop and confirm that the appropriate gear is present in the appropriate quantities.
 * Check your spawn templates for large amounts of autocannons / grenade launchers. Some are fine, but overuse quickly leads to a mission where squads are wiped regardless of their performance in the field!
 * Check whether any mission specific equipment is present (laptop, explosives, incendiary grenades, rally tents, parachutes, etc)
-* The environment settings are set (keep atleast 10-20% fog to limit visibility somewhat)
+* The mission settings are set up according to our guidelines: https://github.com/DextroNC/Framework/wiki/Mission-Settings
 
 
