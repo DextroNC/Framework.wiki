@@ -3,7 +3,7 @@ All Mission Settings can be found in the Eden Editor _>>Attributes_
 # General Settings
 _>>Attributes>>General_
 
-* Titel => Mission Name
+* Titel => Mission Name e.g. "[7R] Holdfast"
 * Overview Text / Loading Screen Text  => Short Description e.g. "Hostage Rescue - US SF"
 * States - Debug Console => Available for Everyone
 * Misc => Set up the Allegiances according to what you need for your Mission
