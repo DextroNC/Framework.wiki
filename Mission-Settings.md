@@ -21,21 +21,6 @@ _>>Attributes>>Multiplayer_
 * Respawn - Show Scoreboard => disabled
 * Respawn - Allow Manual Respawn => enabled
 
-# Performance Settings
-_>>Attributes>>Performance_
-
-Garbage Collection:
-* Minimum Distance = 10
-
-Character Corpses:
-* Mode = All Scenario Objects
-* Limit = 15
-* Min Delay = 5 minutes
-* Max Delay = 5 minutes
-
-Vehicle Wrecks:
-* Mode = None
-
 # Environment Settings
 _>>Attributes>>Environment_
 
