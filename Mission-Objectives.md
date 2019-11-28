@@ -7,7 +7,7 @@ All Trigger settings which are not specifically mentioned are the default settin
 
 ***
 
-# Area Cleared
+# Area Cleared 1
 Trigger Activation:
 * Activation: OPFOR/Independed (Faction we are fighting)
 * Activation Type: Present
@@ -18,6 +18,15 @@ Trigger Expression:
 Comment:
 * Less than 5 enemies in the Area, makes it less predictable and more realistic 
 * Zero enemies: ((count thisList) == 0)
+* All inside Trigger Size
+
+# Area Cleared 2
+Trigger Activation:
+* Activation: Seized by BLUFOR(or faction we're playing as)
+* Activation Type: Present
+
+Comment:
+* If there's more BLUFOR then OPFOR in the area the trigger will activate.
 * All inside Trigger Size
 
 
