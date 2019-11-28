@@ -19,6 +19,7 @@
     - [fw_fnc_civSleeper](https://github.com/DextroNC/Framework/wiki/fw_fnc_civSleeper)
     - [fw_fnc_civSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_civSpawn)
     - [fw_fnc_clearArea](https://github.com/DextroNC/Framework/wiki/fw_fnc_clearArea)
+    - [fw_fnc_rampageArea] (https://github.com/DextroNC/Framework/wiki/fw_fnc_rampageArea)
     - [fw_fnc_exfilCall](https://github.com/DextroNC/Framework/wiki/fw_fnc_exfilCall)
     - [fw_fnc_flag](https://github.com/DextroNC/Framework/wiki/fw_fnc_flag)
     - [fw_fnc_garrison](https://github.com/DextroNC/Framework/wiki/fw_fnc_garrison)
