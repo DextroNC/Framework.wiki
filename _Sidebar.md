@@ -6,13 +6,13 @@
     - [Mission Manager](https://github.com/DextroNC/Framework/wiki/Mission-Manager)
     - [Mission settings](https://github.com/DextroNC/Framework/wiki/Mission-Settings)
     - [Checklist finished missions](https://github.com/DextroNC/Framework/wiki/Checklist-finished-missions)
-    - [Vehicle Infrastructure](https://github.com/DextroNC/Framework/wiki/Base-Infrastructure-when-using-Vehicles)
 - General
     - [Fortication system](https://github.com/DextroNC/Framework/wiki/Fortication-System)
     - [Headless Client](https://github.com/DextroNC/Framework/wiki/Headless-Client)
     - [Patrol settings](https://github.com/DextroNC/Framework/wiki/Patrol-Settings)
     - [Using ambient functions](https://github.com/DextroNC/Framework/wiki/Using-the-ambient-functions)
     - [Vehicle and helicopter spawn](https://github.com/DextroNC/Framework/wiki/Vehicle-and-Helicopter-Spawn)
+    - [Vehicle Infrastructure](https://github.com/DextroNC/Framework/wiki/Base-Infrastructure-when-using-Vehicles)
 - Functions
     - [fn_systemInit](https://github.com/DextroNC/Framework/wiki/fn_systemInit)
     - [fw_fnc_artilleryInit](https://github.com/DextroNC/Framework/wiki/fw_fnc_artilleryInit)
