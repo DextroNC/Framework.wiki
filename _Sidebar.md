@@ -6,6 +6,7 @@
     - [Mission Manager](https://github.com/DextroNC/Framework/wiki/Mission-Manager)
     - [Mission settings](https://github.com/DextroNC/Framework/wiki/Mission-Settings)
     - [Checklist finished missions](https://github.com/DextroNC/Framework/wiki/Checklist-finished-missions)
+    - [Vehicle Infrastructure](https://github.com/DextroNC/Framework/wiki/Base-Infrastructure-when-using-Vehicles)
 - General
     - [Fortication system](https://github.com/DextroNC/Framework/wiki/Fortication-System)
     - [Headless Client](https://github.com/DextroNC/Framework/wiki/Headless-Client)
