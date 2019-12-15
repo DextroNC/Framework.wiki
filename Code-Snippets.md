@@ -1,5 +1,3 @@
-# Code Snippets
-
 These code snippets can be copy-pasted in the debug console and executed to perform
 
 ## Kill all enemy units (Server exec)
