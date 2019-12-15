@@ -1,0 +1,41 @@
+# Code Snippets
+
+These code snippets can be copy-pasted in the debug console and executed to perform
+
+## Kill all enemy units (Server exec)
+Kills all opfor and independent units.
+```sqf
+{if (side _x == opfor || side _x == independent) then {_x setDamage 1}} forEach allUnits;
+```
+## End mission (Global exec)
+Ends the mission with a success (end1) or failure (end2).
+```sqf
+"end1" call BIS_fnc_endMission;
+```
+```sqf
+"end2" call BIS_fnc_endMission;
+```
+
+## Heal all units (Server exec)
+Will heal all units, also wakes unconscious units up.
+```sqf
+{[objNull, _x] call ace_medical_fnc_treatmentAdvanced_fullHealLocal} forEach allUnits;
+```
+
+## Respawn all units (Global exec)
+Will force all dead players to respawn instantly.
+```sqf
+SR_Respawnforce=true;
+```
+
+## Give zeus (??? exec)
+Will give Zeus to the player executing the command.
+```sqf
+[player, (allCurators select 0)] remoteExec ["assignCurator", 2];
+```
+
+## Trigger debrief (Global exec)
+Will delete all enemy units, give a message to players and enable the "debrief" section in the map menu.
+```sqf
+[] call fw_fnc_debrief;
+```

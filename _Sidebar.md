@@ -7,6 +7,7 @@
     - [Mission settings](https://github.com/DextroNC/Framework/wiki/Mission-Settings)
     - [Checklist finished missions](https://github.com/DextroNC/Framework/wiki/Checklist-finished-missions)
 - General
+    - [Code snippets](https://github.com/DextroNC/Framework/wiki/Code-Snippets)
     - [Fortication system](https://github.com/DextroNC/Framework/wiki/Fortication-System)
     - [Headless Client](https://github.com/DextroNC/Framework/wiki/Headless-Client)
     - [Patrol settings](https://github.com/DextroNC/Framework/wiki/Patrol-Settings)
