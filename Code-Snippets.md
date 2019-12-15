@@ -1,4 +1,4 @@
-These code snippets can be copy-pasted in the debug console and executed to perform
+These code snippets can be copy-pasted in the debug console and executed to perform various tasks.
 
 ## Kill all enemy units (Server exec)
 Kills all opfor and independent units.
