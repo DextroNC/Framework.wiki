@@ -25,7 +25,7 @@ Your mission folder should contain a file called _mission.sqm_. This file holds 
 **NOTE:** there should also be a dot with the map name at the end. This is how Arma identifies which map you are making a mission on. So it's important you do not remove it.
 
 4. Open a new window, locate and open the folder where you downloaded this repository to.
-5. Open the _Framework Files_ folder and **COPY** its contents to your Arma 3 Mission folder (see step 2).
+5. Open the _Framework Files_ folder and **COPY** its contents to your Arma 3 Mission folder (the one from step 2).
 
 ![](https://puu.sh/A0oK6/b15fca3c04.gif)
 
