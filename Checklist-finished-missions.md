@@ -10,7 +10,7 @@ A general purpose checklist before giving a mission for review or uploading it t
 * Check whether the means of insertion work, either confirm the paradrop / teleport works or make sure enough vehicles with enough seats are available, **including a vehicle spawn for spawning additional vehicles (regardless of the number of vehicles already placed!).**
 * Call in a supply drop and confirm that the appropriate gear is present in the appropriate quantities.
 * Check your spawn templates for large amounts of autocannons / grenade launchers. Some are fine, but overuse quickly leads to a mission where squads are wiped regardless of their performance in the field!
-* Check whether any mission specific equipment is present (laptop, explosives, incendiary grenades, rally tents, parachutes, etc)
+* Check whether any mission specific equipment is present (laptop, explosives, incendiary grenades, parachutes, etc)
 * The mission settings are set up according to our guidelines: https://github.com/DextroNC/Framework/wiki/Mission-Settings
 
 
