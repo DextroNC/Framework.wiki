@@ -37,3 +37,8 @@ Will delete all enemy units, give a message to players and enable the "debrief" 
 ```sqf
 [] call fw_fnc_debrief;
 ```
+
+## Exclude body from cleanup script
+```sqf
+unit setVariable ["SR_NoRemoval", true,true]
+```
