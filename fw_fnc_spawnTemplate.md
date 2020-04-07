@@ -23,6 +23,11 @@ _! Note that the Mode you select often comes with different Parameters and Funct
    * `Radius`
    * `Optional: Mode`
 
+### Garrison Mode (ZEI)
+* `Spawn` as `String` - Spawn Point for the Unit (Markername).
+* `Mode` as `String` - "ZEI"
+* `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
+
 ### Vehicle Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "VEHICLE"
