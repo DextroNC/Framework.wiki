@@ -70,6 +70,13 @@ Bunker (Bunker is closest Building to Spawn Position):
 ````sqf
 nul=["a2","GARRISON",4,[5,1]] spawn fw_fnc_spawnTemplate;
 ````
+
+### Garrison Mode (ZEI)
+ZEI Garrison of closest Building:
+````sqf
+nul=["o1","ZEI",4] spawn fw_fnc_spawnTemplate;
+````
+
 ### Vehicle Mode
 Default Vehicle Parameters spawning Template 9:
 ````sqf
