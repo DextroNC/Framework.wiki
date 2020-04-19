@@ -3,6 +3,8 @@ nul = [Spawn, Mode, TemplateNumber, [Parameters depending on mode],[Parameters d
 ## Description
 Spawns a saved template with Various parameters passing it into our Patrol Script.
 
+When you provide instead of a template number an array of template numbers, it will select a random template out of the provided array.
+
 _! Note that the Mode you select often comes with different Parameters and Functions !_
 
 ## Parameters
@@ -12,13 +14,13 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 * `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol#parameters) without `Leader`
    * `Zone` (an area object)
-   * `Mode`
+   * `Mode` (Optional, default: "P")
    * `Parameters`
 
 ### Garrison Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "GARRISON"
-* `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
+* `TemplateNumber` as `Integer/Array` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array` - [Patrol Parameters](https://github.com/DextroNC/Framework/wiki/fw_fnc_garrison#parameters) without `Position` and `Units`
    * `Radius`
    * `Optional: Mode`
@@ -26,12 +28,20 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 ### Garrison Mode (ZEI)
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "ZEI"
-* `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
+* `TemplateNumber` as `Integer/Array` - The number of the saved Template you want to spawn.
+
+### Bunker Mode (ZEI)
+* `Spawn` as `String` - Spawn Point for the Unit (Markername).
+* `Mode` as `String` - "BUNKER"
+* `TemplateNumber` as `Integer/Array` - The number of the saved Template you want to spawn.
+* `ParameterArray` as `Array` (Optional)
+   * `Radius` as `Integer`
+
 
 ### Vehicle Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "VEHICLE"
-* `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
+* `TemplateNumber` as `Integer/Array` - The number of the saved Template you want to spawn.
 * `ParameterArray` as `Array`
    * `Waypoint` as `String` - Vehicle will drive to Waypoint, dismount and will get passed to our Patrol Script.
    * `LimitedSpeed` as `Bool` - Vehicle will drive to Waypoint at limited Speed.
@@ -44,7 +54,7 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 ### Air Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
 * `Mode` as `String` - "AIR"
-* `TemplateNumber` as `Integer` - The number of the saved Template you want to spawn.
+* `TemplateNumber` as `Integer/Array` - The number of the saved Template you want to spawn.
 * `Air Paramters` as `Array`
    * `WaypointPos` as `String` - Waypoint Position for the Aircraft (Markername).
    * `WaypointType` as `String` - [Arma 3 Waypoint Types](https://community.bistudio.com/wiki/Waypoint_types), most likely ("SAD", "MOVE", "LOITER").
