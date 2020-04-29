@@ -182,5 +182,5 @@ Trigger Setup to assess success:
 * Condition: hack getVariable ["SR_Hack",0] == 100
 
 Comment:
-* Multiple Hack Areas are possible (Example: SR_Hack_Area = [hack,hack2,hack3];)
+* Multiple Hack Areas are possible _Example:_ SR_Hack_Area = [hack,hack2,hack3];
 * Example Trigger Name: hack
