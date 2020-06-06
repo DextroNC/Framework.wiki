@@ -26,7 +26,7 @@ Will force all dead players to respawn instantly.
 SR_Respawnforce=true;
 ```
 
-## Give zeus (??? exec)
+## Give zeus (Local exec)
 Will give Zeus to the player executing the command.
 ```sqf
 [player, (allCurators select 0)] remoteExec ["assignCurator", 2];
