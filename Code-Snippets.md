@@ -42,3 +42,14 @@ Will delete all enemy units, give a message to players and enable the "debrief" 
 ```sqf
 unit setVariable ["SR_NoRemoval", true,true]
 ```
+
+## Add vehicle loadout on preplaced vehicles. 
+```sqf
+if (isServer) then {nul= [this, 2] execVM "loadouts\_vehicle_cargo_content.sqf";};
+```
+2 = infantry
+3 = Echo
+4 = Fox
+
+If you want to add stuff to the infantry/echo/fox loadout or have british vic that needs ammo you can do that here: 
+_vehicle_cargo_content.sqf 
