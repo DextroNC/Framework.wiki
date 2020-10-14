@@ -100,7 +100,7 @@ Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-conv
 
 # Destroy Object(s) / Kill a Person(s)
 Trigger Expression:
-* Condition: !alive target
+*Condition: !alive target
 *for multiple targets:
 *Condition: !(alive vip1) && !(alive vip2)
 
