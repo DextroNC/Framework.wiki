@@ -98,9 +98,11 @@ Comments:
 
 Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-convoy-script-release/
 
-# Destroy Objects / Kill a Person
+# Destroy Object(s) / Kill a Person(s)
 Trigger Expression:
 * Condition: !alive target
+*for multiple targets:
+*Condition: !(alive vip1) && !(alive vip2)
 
 Comment:
 * target: Variable Name of Object or Unit
