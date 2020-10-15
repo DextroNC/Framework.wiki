@@ -29,80 +29,12 @@ Comment:
 * If there's more BLUFOR then OPFOR in the area the trigger will activate.
 * All inside Trigger Size
 
-# Convoy Ambush
-Trigger Expression:
-!alive target
-
-Comment:
-* target: Variable Name of a vehicle in the convoy that is to be destroyed.
-
-Steps to create:
-1. Add the following to your mission's init.sqf:
-```
-// Convoy Function
-TOV_fnc_SimpleConvoy = { 
-	params ["_convoyGroup",["_convoySpeed",50],["_convoySeparation",50]];
-	_convoyGroup setFormation "COLUMN";
-	{(vehicle _x) limitSpeed _convoySpeed*1.15} forEach (units _convoyGroup);
-	(vehicle leader _convoyGroup) limitSpeed _convoySpeed;
-	while {sleep 10;true} do { 
-		{
-			(vehicle _x) setConvoySeparation _convoySeparation;
-			if (speed vehicle _x < 5) then {
-				(vehicle _x) doFollow (leader _convoyGroup);
-			};	
-		} forEach (units _convoyGroup)-(crew (vehicle (leader _convoyGroup)))-[player]; 
-	}; 
-};
-```
-2. Wherever you want the convoy to start, place down the vehicles starting with the lead vehicle. **Group each vehicle to the lead vehicle.**
-
-3. Disable VCOM Formation Changes on **every driver in the convoy.** Add this to the init of every driver:
-```
-this setVariable ["VCM_DisableForm",true]; 
-```
-
-4. On the front vehicle, under the group's attributes, set the formation to column and the behaviour to safe. Make sure the 'Combat Mode' is set to 'Open Fire, Keep Formation'. It's very important they're not allowed to change formation from column.
-
-5. Call the convoy script on the lead vehicle's init (not the group init):
-```
-convoyScript = [group this, convoySpeed, convoySeparation, pushThrough] spawn TOV_fnc_SimpleConvoy;
-```
-Comments:
-* convoySpeed is the maximum speed (km/h) of each vehicle as an integer.
-* convoySeparation is the distance (metres) between each vehicle as an integer. Don't take this value for gospel if the terrain is hilly or vehicles have different speed capabilities. A BTR will struggle more up hill than a GAZ.
-* pushThrough is true/false - should the convoy push through contact? (true = yes)
-
-6. Give the group some waypoints. Recommend starting with a 'hold' waypoint so the convoy doesn't move until it's supposed to. You can put this just in front of the lead vehicle. Also place down some 'move' waypoints along the convoy's route. It'll take the shortest path my default, so if you want it to take a specific route which is longer, put waypoints down that specific road.
-
-Also try to avoid placing waypoints on corners or in spots where a vehicle in the convoy will be left on a different road to the lead, as they occasionally struggle rejoining the column then. They also may collide if one vehicle has bad brakes compared to the vehicle in front, so ensure you give more than 20m spacing between vehicles and don't try to make them do silly speeds
-
-7. Give the convoy a trigger to move. They seem to ignore 'set waypoint activation' on the 'hold' waypoint, so I usually do the following:
-
-Trigger condition: 
-``` 
-["previous_task_id"] call BIS_fnc_taskState == "SUCCEEDED"
-```
-
-Trigger On Activation:
-```
-deleteWaypoint [ConvoyGroup, 1]; 
-
-```
-
-This checks whether the previous task has been completed, and deletes the first waypoint in the convoy's waypoints (typically a hold marker)
-
-Comments:
-* convoyGroup is the variable name of the convoy's group
-* 1 is the 'hold' waypoint's position in the group's waypoint array, being the first waypoint it has. The waypoints will be re-indexed after this is deleted, so waypoint 2 will become waypoint 1 and so on.
-
-Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-convoy-script-release/
-
 # Destroy Object(s) / Kill a Person(s)
 Trigger Expression:
-*Condition: !alive target
-*for multiple targets:
-*Condition: !(alive vip1) && !(alive vip2)
+* Condition: !alive target
+
+For multiple targets:
+* Condition: !alive target1 && !alive target2
 
 Comment:
 * target: Variable Name of Object or Unit
@@ -202,9 +134,14 @@ Comment:
    * Init Line: nul = [this,["f1","f2","f3","f4"],20,false] spawn fw_fnc_hvt;
 
 Trigger Expression:
-* Condition (he escaped): hvt getVariable ["SR_HVT_Escaped",false]
-* Condition (he surrendered): hvt getVariable ["ace_captives_isSurrendering", false]
-* Condition (he has been captured): hvt getVariable ["ace_captives_isHandcuffed", false]
+* Condition (he escaped):
+```hvt getVariable ["SR_HVT_Escaped",false]```
+* Condition (he surrendered):
+```hvt getVariable ["ace_captives_isSurrendering", false]```
+* Condition (he has been captured):
+```hvt getVariable ["ace_captives_isHandcuffed", false]```
+* Condition (he has been killed): 
+```!alive hvt```
 
 Comment:
 * "f1" to "f4": marker names, the path the hvt will flee
@@ -238,6 +175,8 @@ Trigger Expression:
 * Wounded
    * Init Line: [this, true,6000,true] call ace_medical_fnc_setUnconscious;
 
+**May not work due to new ace!**
+
 More Info: https://github.com/acemod/ACE3/issues/2816
 
 # Hacking
@@ -254,3 +193,72 @@ Trigger Setup to assess success:
 Comment:
 * Multiple Hack Areas are possible _Example:_ SR_Hack_Area = [hack,hack2,hack3];
 * Example Trigger Name: hack
+
+# Convoy Ambush
+Trigger Expression:
+!alive target
+
+Comment:
+* target: Variable Name of a vehicle in the convoy that is to be destroyed.
+
+Steps to create:
+1. Add the following to your mission's init.sqf:
+```
+// Convoy Function
+TOV_fnc_SimpleConvoy = { 
+	params ["_convoyGroup",["_convoySpeed",50],["_convoySeparation",50]];
+	_convoyGroup setFormation "COLUMN";
+	{(vehicle _x) limitSpeed _convoySpeed*1.15} forEach (units _convoyGroup);
+	(vehicle leader _convoyGroup) limitSpeed _convoySpeed;
+	while {sleep 10;true} do { 
+		{
+			(vehicle _x) setConvoySeparation _convoySeparation;
+			if (speed vehicle _x < 5) then {
+				(vehicle _x) doFollow (leader _convoyGroup);
+			};	
+		} forEach (units _convoyGroup)-(crew (vehicle (leader _convoyGroup)))-[player]; 
+	}; 
+};
+```
+2. Wherever you want the convoy to start, place down the vehicles starting with the lead vehicle. **Group each vehicle to the lead vehicle.**
+
+3. Disable VCOM Formation Changes on **every driver in the convoy.** Add this to the init of every driver:
+```
+this setVariable ["VCM_DisableForm",true]; 
+```
+
+4. On the front vehicle, under the group's attributes, set the formation to column and the behaviour to safe. Make sure the 'Combat Mode' is set to 'Open Fire, Keep Formation'. It's very important they're not allowed to change formation from column.
+
+5. Call the convoy script on the lead vehicle's init (not the group init):
+```
+convoyScript = [group this, convoySpeed, convoySeparation, pushThrough] spawn TOV_fnc_SimpleConvoy;
+```
+Comments:
+* convoySpeed is the maximum speed (km/h) of each vehicle as an integer.
+* convoySeparation is the distance (metres) between each vehicle as an integer. Don't take this value for gospel if the terrain is hilly or vehicles have different speed capabilities. A BTR will struggle more up hill than a GAZ.
+* pushThrough is true/false - should the convoy push through contact? (true = yes)
+
+6. Give the group some waypoints. Recommend starting with a 'hold' waypoint so the convoy doesn't move until it's supposed to. You can put this just in front of the lead vehicle. Also place down some 'move' waypoints along the convoy's route. It'll take the shortest path my default, so if you want it to take a specific route which is longer, put waypoints down that specific road.
+
+Also try to avoid placing waypoints on corners or in spots where a vehicle in the convoy will be left on a different road to the lead, as they occasionally struggle rejoining the column then. They also may collide if one vehicle has bad brakes compared to the vehicle in front, so ensure you give more than 20m spacing between vehicles and don't try to make them do silly speeds
+
+7. Give the convoy a trigger to move. They seem to ignore 'set waypoint activation' on the 'hold' waypoint, so I usually do the following:
+
+Trigger condition: 
+``` 
+["previous_task_id"] call BIS_fnc_taskState == "SUCCEEDED"
+```
+
+Trigger On Activation:
+```
+deleteWaypoint [ConvoyGroup, 1]; 
+
+```
+
+This checks whether the previous task has been completed, and deletes the first waypoint in the convoy's waypoints (typically a hold marker)
+
+Comments:
+* convoyGroup is the variable name of the convoy's group
+* 1 is the 'hold' waypoint's position in the group's waypoint array, being the first waypoint it has. The waypoints will be re-indexed after this is deleted, so waypoint 2 will become waypoint 1 and so on.
+
+Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-convoy-script-release/
