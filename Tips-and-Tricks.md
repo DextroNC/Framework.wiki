@@ -5,3 +5,5 @@ The following page is a collection of some tips and tricks as well as some A3 qu
 2. If you modify buildings in the editor to destroy them. Hide the destroyed building. Otherwise it will load a destroyed building and the none destroyed version, leaving you with both in your mission.
 
 3. Remember, less ai means more intelligent and formidable ai given less load on the server and HC means the hardware can "think" better.
+
+4. With ```BIS_fnc_ambientFlyby``` ([Link](https://community.bistudio.com/wiki/BIS_fnc_ambientFlyby)) you can create ambient effects for atmosphere in your mission.
