@@ -2,6 +2,7 @@
 - Mission making
     - [Creating a new mission](https://github.com/DextroNC/Framework/wiki/Creating-a-new-mission)
     - [Loadouts](https://github.com/DextroNC/Framework/wiki/Loadouts)
+    - [Tips and Tricks](https://github.com/DextroNC/Framework/wiki/Tips-and-Tricks)
     - [Mission objectives](https://github.com/DextroNC/Framework/wiki/Mission-Objectives)
     - [Mission Manager](https://github.com/DextroNC/Framework/wiki/Mission-Manager)
     - [Mission settings](https://github.com/DextroNC/Framework/wiki/Mission-Settings)
