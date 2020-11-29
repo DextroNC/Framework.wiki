@@ -1,3 +1,3 @@
 The following page is a collection of some tips and tricks as well as some A3 quirks to consider in mission making:
 
-1. If you use ´´´allPlayers``` 
+1. If you use ```sqf allPlayers``` ([Link](https://community.bistudio.com/wiki/allPlayers)) consider that it also counts the headless clients as players. Combine it with ```sqf hasInterface``` ([Link](https://community.bistudio.com/wiki/hasInterface)) to filter out headless clients which do not have an interface. Example: ```sqf {has interface _x} count allPlayers```.
