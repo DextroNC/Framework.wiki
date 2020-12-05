@@ -11,7 +11,7 @@ Adds an ambient animation to an AI unit.
 ## Animation Types
 
 | Number        | Animation     |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | 1      | right-aligned |
 | 2      | centered      |
 | 3 | are neat      |
