@@ -12,9 +12,17 @@ Adds an ambient animation to an AI unit.
 
 | Number        | Animation     |
 | :-------------: |:-------------:|
-| 1      | right-aligned |
-| 2      | centered      |
-| 3 | are neat      |
+| 0 |Stop Animation|
+| 1 |        |
+| 2 |        |
+| 3 |        |
+| 4 |        |
+| 5 |        |
+| 6 |        |
+| 7 |        |
+| 8 |        |
+| 9 |        |
+
 
 ## Examples  
 
