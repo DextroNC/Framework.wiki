@@ -11,7 +11,7 @@ Adds an ambient animation to an AI unit.
 ## Animation Types
 
 | Number        | Animation     |
-| :-------------: |:-------------:|
+| :-------------: |-------------|
 | 0 |Stop Animation|
 | 1 |Sit on Floor|
 | 2 |Sit on Floor (Armed)|
