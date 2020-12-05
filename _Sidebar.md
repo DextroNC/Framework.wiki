@@ -18,6 +18,7 @@
 - Functions
     - [fn_systemInit](https://github.com/DextroNC/Framework/wiki/fn_systemInit)
     - [fw_fnc_artilleryInit](https://github.com/DextroNC/Framework/wiki/fw_fnc_artilleryInit)
+    - [fw_fnc_ambientAnimation](https://github.com/DextroNC/Framework/wiki/fw_fnc_ambientAnimation)
     - [fw_fnc_cargoSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_cargoSpawn)
     - [fw_fnc_civSleeper](https://github.com/DextroNC/Framework/wiki/fw_fnc_civSleeper)
     - [fw_fnc_civSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_civSpawn)
