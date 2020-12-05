@@ -11,10 +11,10 @@ Adds an ambient animation to an AI unit.
 ## Animation Types
 
 | Number        | Animation     |
-| ------------- |:------------------------:|
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      |
+| ------------- |:-------------:|
+| 1      | right-aligned |
+| 2      | centered      |
+| 3 | are neat      |
 
 ## Examples  
 
