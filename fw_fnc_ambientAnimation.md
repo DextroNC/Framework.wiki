@@ -1,4 +1,4 @@
-nul = [Unit,AnimationType,CombatReady] spawn fw_fnc_civSpawn;
+nul = [Unit,AnimationType,CombatReady] spawn fw_fnc_ambientAnimation;
 
 ## Description
 Adds an ambient animation to an AI unit.
