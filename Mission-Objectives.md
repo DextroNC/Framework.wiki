@@ -111,6 +111,7 @@ Comment:
 * Trigger: Timer Countdown advisable giving players more time
 
 # Hostages as hidden Hostiles
+_**This currently doesn't work. Even when grenade is removed hvt will still blow up. Currently looking into alternatives. **_
 Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory.
 
 Preparation:
