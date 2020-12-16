@@ -111,23 +111,19 @@ Comment:
 * Trigger: Timer Countdown advisable giving players more time
 
 # Hostages as hidden Hostiles
-_**This currently doesn't work. Even when grenade is removed hvt will still blow up. Currently looking into alternatives. **_
-Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory.
+Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory or pull out a gun.
 
 Preparation:
-* Hostage
-    * Assign Variable Name (Example: vip1)
-    * Add Hand Grenade to inventory (Init Line: if(isServer)then{this addItem "HandGrenade";};)
-    * Hostage Init Line: this disableAI "ALL";
+  * Spawn a civilian and add to his init:
+    * this disableAI "ALL";
+    * nul = [this, 1] spawn fw_fnc_civSleeper;
 
-Trigger Condition:
-* !(vehicle vip1 == vip1)
-
-Trigger Expression:
-* if (isServer) then {"M_PG_AT" createVehicle (position vip1);};
+Alternatively
+  * nul = [this, 2] spawn fw_fnc_civSleeper;
 
 Comment:
-* Add a timer to the Trigger
+* 1 gives HVT grenade for suicide bombing.
+* 2 gives HVT pistol and enabled him to break his zip tie. 
 
 # HVT Arrest / Kill
 * HVT
