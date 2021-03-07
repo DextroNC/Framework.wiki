@@ -48,6 +48,12 @@ If true it adds a flashlight to the guns of AI spawned by fw_fnc_spawnTemplate, 
 
 **SR_AI_forceFlashlight (BOOL)** - Force turn flashlight of AI on (Default: false).
 
+**SR_Respawn_Max (Integer)** - Set the max respawn timer (Default: 600, e.g. 600s/5min)
+
+**SR_Wave_Size (Integer)** - Count of dead players to trigger a respawn wave (Default: 2)
+
+**SR_Spawn_Height (Integer)** - Height adjustment for respawning on carries (Default: 0, no adjustment)
+
 **SR_Night (Bool)** - 
 If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false).
 
