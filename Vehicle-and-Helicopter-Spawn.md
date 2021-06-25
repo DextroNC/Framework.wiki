@@ -22,6 +22,7 @@ this addaction ["<t color='#00FF00'>" +"Spawn UH-60", fw_fnc_heloSpawn,["RHS_UH6
 this addaction ["<t color='#00FF00'>" +"Spawn 7R AW159 Armed Heavy", fw_fnc_heloSpawn,["SR_AW159_A_Black",pad,false,[["PylonRight1","PylonRack_3Rnd_LG_scalpel",true]]]]; 
 ````
 Changing Pylons
+
 To allow for the pylons of Helicopters or Jets to be changed by the pilots, an ammo truck is needed. You can use any truck that has Ammo in the name or you can set a truck's attributes to is Ammo in the ACE settings menu. The vehicle does not need to be manned but it does need to be quite close to the Helicopter or Jet.
 
 # Vehicle Spawn
