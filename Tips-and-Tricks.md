@@ -9,10 +9,10 @@ The following page is a collection of some tips and tricks as well as some A3 qu
 4. With ```BIS_fnc_ambientFlyby``` ([Link](https://community.bistudio.com/wiki/BIS_fnc_ambientFlyby)) you can create ambient effects for atmosphere in your mission.
 
 5. If you wrap your activation code with the syntax below you can use 'sleep' for example: sleep 5;
-    ```sqf
+```sqf
 handle = [] spawn {
-       btr1 setDamage 1;
-       sleep 3;
-       btr2 setFuel 1;
+  btr1 setDamage 1;
+  sleep 3;
+  btr2 setFuel 1;
 };
 ```
