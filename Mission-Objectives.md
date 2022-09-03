@@ -7,7 +7,11 @@ All Trigger settings which are not specifically mentioned are the default settin
 
 ***
 
-# Area Cleared 1
+## Objectives
+
+<details>
+  <summary>Area Cleared 1</summary>
+
 Trigger Activation:
 * Activation: OPFOR/Independed (Faction we are fighting)
 * Activation Type: Present
@@ -20,7 +24,11 @@ Comment:
 * Zero enemies: ((count thisList) == 0)
 * All inside Trigger Size
 
-# Area Cleared 2
+</details>
+
+<details>
+  <summary>Area Cleared 2</summary>
+
 Trigger Activation:
 * Activation: Seized by BLUFOR(or faction we're playing as)
 * Activation Type: Present
@@ -29,7 +37,12 @@ Comment:
 * If there's more BLUFOR then OPFOR in the area the trigger will activate.
 * All inside Trigger Size
 
-# Destroy Object(s) / Kill a Person(s)
+</details>
+
+
+<details>
+  <summary>Destroy Object(s) / Kill a Person(s)</summary>
+
 Trigger Expression:
 * Condition: !alive target
 
@@ -43,7 +56,11 @@ Comment:
 * Objects mostly Ammo Boxes or Vehicles
 * use in editor debug console: do3DENAction "ToggleMapIDs";
 
-# Protect Objects / Protect a Person
+</details>
+
+<details>
+  <summary>Protect Objects / Protect a Person</summary>
+
 Trigger Expression:
 * Condition: alive target
 
@@ -51,7 +68,13 @@ Comment:
 * target: Variable Name of Object or Unit
 * Works for Units and Objects
 
-# Destroy Buildings
+</details>
+
+
+
+<details>
+  <summary>Destroy Buildings</summary>
+
 Preparation:
 * Find Building ID
    * Open Debug Console in Editor (Tools>Debug Console...)
@@ -77,7 +100,11 @@ Trigger Expression:
 Comment:
 * You might have to remove the "Building" parameter from the nearestObject command when the building you are targeting is not actually classified as a building, in these szenarios you need to find the class type of the object. This should not be used without the class type parameter.
 
-# Incendiary Deployment
+</details>
+
+
+<details>
+  <summary>Incendiary Deployment</summary>
 Trigger Expression:
 * Condition: count (position thisTrigger nearObjects ["rhs_ammo_an_m14_th3", 3]) > 0
 
@@ -85,7 +112,12 @@ Comment:
 * Inendiary Grenade Classname for Inventory: "rhs_mag_an_m14_th3"
 * 3: distance from Trigger Position
 
-# Hostages at Gunpoint
+</details>
+
+
+
+<details>
+  <summary>Hostages at Gunpoint</summary>
 Hostages are not being engaged by Guards. Once the Trigger triggers, Hostages will be engaged by guards.
 
 Preparation:
@@ -110,7 +142,11 @@ Comment:
 * Example assumption is Resistance faction is hostile to Guard's faction
 * Trigger: Timer Countdown advisable giving players more time
 
-# Hostages as hidden Hostiles
+</details>
+
+<details>
+  <summary>Hostages as hidden hostiles</summary>
+
 Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory or pull out a gun.
 
 Preparation:
@@ -125,7 +161,11 @@ Comment:
 * 1 gives HVT grenade for suicide bombing.
 * 2 gives HVT pistol and enabled him to break his zip tie. 
 
-# HVT Arrest / Kill
+</details>
+
+<details>
+  <summary>HVT Arrest/Kill</summary>
+
 * HVT
    * Assign Variable Name (Example: hvt)
    * Init Line: nul = [this,["f1","f2","f3","f4"],20,false] spawn fw_fnc_hvt;
@@ -145,14 +185,21 @@ Comment:
 * 20: Minimum distance from Player for HVT to surrender
 * Last Param in fw_fnc_hvt is vehicle use true/false
 
-# Dogtag Collection
+</details>
+
+<details>
+  <summary>Dogtag Collection</summary>
 * Target
    * Assign Variable Name (Example: vip1)
 
 Trigger Expression:
 * Condition: ((vip1 getVariable "ace_dogtags_dogtagTaken") isEqualTo vip1)
 
-# Intel Collection
+</details>
+
+<details>
+  <summary>Intel Collection</summary>
+
 * Intel Object
    * Assign Variable Name (Example: intel1)
    * Init Line: nul = [this, 3, "Collecting Intel..."] spawn fw_fnc_intelAction;
@@ -160,7 +207,11 @@ Trigger Expression:
 Trigger Expression:
 * Condition: !alive intel1
 
-# Investigation
+</details>
+
+<details>
+  <summary>Investigation</summary>
+
 * Investigation Object
    * Assign Variable Name (Example: intel1)
    * Init Line: nul = [this, 3, "Investigating...","Investigate",true] spawn fw_fnc_intelAction;
@@ -168,7 +219,11 @@ Trigger Expression:
 Trigger Expression:
 * Condition: intel1 getVariable ["SR_Investigated",false]
 
-# Rescue Wounded
+</details>
+
+<details>
+  <summary>Rescue Wounded</summary>
+
 * Wounded
    * Init Line: [this, true,6000,true] call ace_medical_fnc_setUnconscious;
 
@@ -176,7 +231,10 @@ Trigger Expression:
 
 More Info: https://github.com/acemod/ACE3/issues/2816
 
-# Hacking
+</details>
+
+<details>
+  <summary>Hacking</summary>
 
 Preparation:
 * Create a Trigger (size will be the Hack Area)
@@ -192,7 +250,11 @@ Comment:
 * Multiple Hack Areas are possible _Example:_ SR_Hack_Area = [hack,hack2,hack3];
 * Example Trigger Name: hack
 
-# Convoy Ambush
+</details>
+
+<details>
+  <summary>Convoy Ambush</summary>
+
 Trigger Expression:
 !alive target
 
@@ -201,7 +263,7 @@ Comment:
 
 Steps to create:
 1. Add the following to your mission's init.sqf:
-```
+```sqf
 // Convoy Function
 TOV_fnc_SimpleConvoy = { 
 	params ["_convoyGroup",["_convoySpeed",50],["_convoySeparation",50]];
@@ -221,14 +283,14 @@ TOV_fnc_SimpleConvoy = {
 2. Wherever you want the convoy to start, place down the vehicles starting with the lead vehicle. **Group each vehicle to the lead vehicle.**
 
 3. Disable VCOM Formation Changes on **every driver in the convoy.** Add this to the init of every driver:
-```
+```sqf
 this setVariable ["VCM_DisableForm",true]; 
 ```
 
 4. On the front vehicle, under the group's attributes, set the formation to column and the behaviour to safe. Make sure the 'Combat Mode' is set to 'Open Fire, Keep Formation'. It's very important they're not allowed to change formation from column.
 
 5. Call the convoy script on the lead vehicle's init (not the group init):
-```
+```sqf
 convoyScript = [group this, convoySpeed, convoySeparation, pushThrough] spawn TOV_fnc_SimpleConvoy;
 ```
 Comments:
@@ -243,12 +305,12 @@ Also try to avoid placing waypoints on corners or in spots where a vehicle in th
 7. Give the convoy a trigger to move. They seem to ignore 'set waypoint activation' on the 'hold' waypoint, so I usually do the following:
 
 Trigger condition: 
-``` 
+```sqf
 ["previous_task_id"] call BIS_fnc_taskState == "SUCCEEDED"
 ```
 
 Trigger On Activation:
-```
+```sqf
 deleteWaypoint [ConvoyGroup, 1]; 
 
 ```
@@ -260,3 +322,5 @@ Comments:
 * 1 is the 'hold' waypoint's position in the group's waypoint array, being the first waypoint it has. The waypoints will be re-indexed after this is deleted, so waypoint 2 will become waypoint 1 and so on.
 
 Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-convoy-script-release/
+
+</details>
