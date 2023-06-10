@@ -3,6 +3,8 @@ nul = [Zone,[Classnames],Count,SuicideBombers,SleeperBomber,SleeperShooter] spaw
 ## Description
 Spawns Civilians in an Area which will randomly patrol, occupy buildings or stand nearby roads. Further it allows to spawn in addition Suicide Bombers and Sleepers. Sleepers are Civilians which under conditions will turn hostile.
 
+Use square zones whenever possible for this function. Because when defining a zone, only the "A" size is used in the script.
+
 ## Parameters
 * `Zone` as `String` - Zone in which civilians spawn and operate (rectangle Area-Marker Name).
 * `Classnames` as `Array of Strings` - Classnames of civilians on which the script randomly draws.
