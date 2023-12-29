@@ -7,7 +7,7 @@ Randomly locks a number door in the defined trigger using the provided "Door Cha
 * `Trigger` as `Object` - Trigger defining the Area.
 * `Door Chance` as `Number` - Number defining the probability any door within a selected building will be locked.
 * `Building Chance` as `Number` - Number defining the probability any building within the trigger area will be selected.
-* `Excluded Buildings` as `Array` - Units which will not be deleted.
+* `Excluded Buildings` as `Array` - Buildings which will never have any locked doors.
 
 ## Examples
 Example Call (Executed Within Trigger):
