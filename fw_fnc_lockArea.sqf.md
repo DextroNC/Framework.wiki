@@ -12,10 +12,10 @@ Randomly locks a number door in the defined trigger using the provided "Door Cha
 ## Examples
 Example Call (Executed Within Trigger):
 ```sqf
-nul = [thisTrigger,0.33,0.5] spawn fw_fnc_lockAreaDoors;;
+nul = [thisTrigger,0.33,0.5] spawn fw_fnc_lockAreaDoors;
 ```
 
 Lock All Doors within Area (Executed Within Trigger):
 ```sqf
-nul = [thisTrigger,1,1] spawn fw_fnc_lockAreaDoors;;
+nul = [thisTrigger,1,1] spawn fw_fnc_lockAreaDoors;
 ```
