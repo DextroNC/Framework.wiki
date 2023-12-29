@@ -43,6 +43,7 @@
     - [fw_fnc_zeus](https://github.com/DextroNC/Framework/wiki/fw_fnc_zeus)
     - [fw_fnc_debrief](https://github.com/DextroNC/Framework/wiki/fw_fnc_debrief)
     - [fn_goUndercover](https://github.com/DextroNC/Framework/wiki/fn_goUndercover.sqf)
+    - [fn_lockArea](https://github.com/DextroNC/Framework/wiki/fn_lockArea.sqf)
 - Legacy
     - [UPSMON.sqf](https://github.com/DextroNC/Framework/wiki/UPSMON.sqf)
     - [Zen_OccupyHouse.sqf](https://github.com/DextroNC/Framework/wiki/Zen_OccupyHouse.sqf)
