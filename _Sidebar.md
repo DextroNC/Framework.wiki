@@ -41,6 +41,7 @@
     - [fw_fnc_teleport](https://github.com/DextroNC/Framework/wiki/fw_fnc_teleport)
     - [fw_fnc_vehiclePatrol](https://github.com/DextroNC/Framework/wiki/fw_fnc_vehiclePatrol)
     - [fw_fnc_vehicleSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_vehicleSpawn)
+    - [fw_fnc_vip](https://github.com/DextroNC/Framework/wiki/fw_fnc_vip)
     - [fw_fnc_zeus](https://github.com/DextroNC/Framework/wiki/fw_fnc_zeus)
     - [fw_fnc_debrief](https://github.com/DextroNC/Framework/wiki/fw_fnc_debrief)
     - [fn_goUndercover](https://github.com/DextroNC/Framework/wiki/fn_goUndercover.sqf)
