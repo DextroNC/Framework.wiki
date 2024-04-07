@@ -17,7 +17,7 @@
     - [Vehicle Infrastructure](https://github.com/DextroNC/Framework/wiki/Base-Infrastructure-when-using-Vehicles)
 - Functions
     - [fn_systemInit](https://github.com/DextroNC/Framework/wiki/fn_systemInit)
-    - [fw_fnc_addHackArea](https://github.com/DextroNC/Framework/wiki/fn_addHackArea)
+    - [fw_fnc_addHackArea](https://github.com/DextroNC/Framework/wiki/fn_fnc_addHackArea)
     - [fw_fnc_artilleryInit](https://github.com/DextroNC/Framework/wiki/fw_fnc_artilleryInit)
     - [fw_fnc_ambientAnimation](https://github.com/DextroNC/Framework/wiki/fw_fnc_ambientAnimation)
     - [fw_fnc_cargoSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_cargoSpawn)
