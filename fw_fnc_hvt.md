@@ -1,7 +1,9 @@
 nul = [Unit, [EscapeRoute], SurrenderRange, useVehicles] spawn fw_fnc_hvt;
 
 ## Description
-The HVT will start fleeing along the EscapeRoute when players are nearby. He will surrender if a player is within the SurrenderRange.
+The HVT will start fleeing along the EscapeRoute when players are nearby (when array of markers provided) or will display ambient animation (if provided integer animationn number). He will surrender if a player is within the `SurrenderRange`.
+
+The HVT will not be removed from the auto corpse removal.
 
 ## Parameters
 * `Unit` as `Object` - The HVT.
