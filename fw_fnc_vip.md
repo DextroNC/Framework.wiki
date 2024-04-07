@@ -1,4 +1,4 @@
-nul = [Unit, Animation, Sleeper] spawn fw_fnc_hvt;
+nul = [Unit, Animation, Sleeper] spawn fw_fnc_vip;
 
 ## Description
 VIP will stay at location and display an ambient animation. VIP will not be removed by the auto corpse removal. VIP can be set up as a sleeper, meaning a hostile pretending to be a civilian (suicide bomber or gunman).
