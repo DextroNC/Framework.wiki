@@ -53,3 +53,8 @@ if (isServer) then {nul= [this, 2] execVM "loadouts\_vehicle_cargo_content.sqf";
 
 If you want to add stuff to the infantry/echo/fox loadout or have british vic that needs ammo you can do that here: 
 _vehicle_cargo_content.sqf 
+
+## Add supply loadout on preplaced supply drops. 
+```sqf
+if (isServer) then {nul= [this, 1] execVM "loadouts\_supply_drop_content.sqf";};
+```
