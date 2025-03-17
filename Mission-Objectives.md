@@ -188,6 +188,25 @@ Comment:
 </details>
 
 <details>
+  <summary>IED Defusal</summary>
+
+* IED
+   * Object: Use the explosives found in Props (Yellow Objects tab) > IEDD Notebock > IEDs
+   * Assign Variable Name (Example: ied)
+
+Trigger Expression:
+* Condition (IED Defused):
+```!(ied getVariable "iedd_ied_bomb")```
+* Condition (IED Exploded):
+```!alive ied```
+
+Comment:
+* In the object attributes, you should set the chance of dud/fake to 0% for IEDs the player must defuse
+* Chance of failure is quite high with this objective, consider the possibility that it does not get defused
+
+</details>
+
+<details>
   <summary>Dogtag Collection</summary>
 * Target
    * Assign Variable Name (Example: vip1)
