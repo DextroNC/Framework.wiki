@@ -23,7 +23,7 @@ Will heal all units, also wakes unconscious units up.
 ## Respawn all units (Global exec)
 Will force all dead players to respawn instantly.
 ```sqf
-SR_Respawnforce=true;
+[] spawn fw_fnc_forceRespawn;
 ```
 
 ## Give zeus (Local exec)
