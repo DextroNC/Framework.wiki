@@ -48,21 +48,15 @@ If true it adds a flashlight to the guns of AI spawned by fw_fnc_spawnTemplate, 
 
 **SR_AI_forceFlashlight (BOOL)** - Force turn flashlight of AI on (Default: false).
 
-**SR_Spawn_Height (Integer)** - Height adjustment for respawning on carries (Default: 0, no adjustment)
+**SR_Spawn_Height (Integer)** - Height adjustment for respawning on carriers, to get needed value execute `hint format ["%1", (getPosASL player) select 2]` in the console (Default: 0, no adjustment)
 
 **SR_Night (Bool)** - 
 If true players receive night gear from the loadouts. Depending on the loadouts itself this may include NVGs and Flares (Defaul: false).
 
 **SR_Camo_Coef (Float between 0 and 1)** - 
-If SR_Night is true it will reduce the camoflage coefficient of all standard infantry units enabling the AI to spot them easier especially during low light conditions. This feature is meant to compensate for the AI unlike the players not having NVGs (Default: 0.75).
+If SR_Night is true it will reduce the camouflage coefficient of all standard infantry units enabling the AI to spot them easier especially during low light conditions. This feature is meant to compensate for the AI unlike the players not having NVGs (Default: 0.75).
 
-**ace_medical_poisonKit** - 
-If true players receive one atropine upon equipping a gasmask for the first time during a life (Default: true).
-
-**ace_medical_gasMask (Classname as String)** - 
-Classname for the Gaskmask faceware, please only use gasmask models for immersion (Default: "Mask_M50").
-
-**SR_Vehicle_Drop (ARRAY)** - Array for dynamic vehicle drop (["diplay text","classname",vehicle loadout number]). 
+**SR_Vehicle_Drop (ARRAY)** - Array for dynamic vehicle drop (`["diplay text","classname",vehicle loadout number]`). 
 
 **ExfilHelolock (Bool)** - 
 If true it locks the Exfil helicopter e.g. it will not be available (Default: false).
