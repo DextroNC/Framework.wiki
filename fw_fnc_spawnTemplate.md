@@ -64,44 +64,44 @@ _! Note that the Mode you select often comes with different Parameters and Funct
 ## Examples
 ### Patrol Mode
 Default Patrol Parameters spawning Template 5 inside the Patrol Zone which they will Patrol:
-````sqf
-nul=["a1","PATROL",5,["a1","P"]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["a1", "PATROL", 5, ["a1", "P"]] spawn fw_fnc_spawnTemplate;
+```
 Infantry Counter Attack spawned outside of Patrol Zone with forced Waypoint, using Template Unit 7:
-````sqf
-nul=["is1","PATROL",7,["a0","R"]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["is1", "PATROL", 7, ["a0", "R"]] spawn fw_fnc_spawnTemplate;
+```
 ### Garrison Mode
 Equal Spreading with Rooftops over 200m Radius from Spawn Location for Template 3:
-````sqf
-nul=["a1","GARRISON",3,[200]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["a1", "GARRISON", 3, [200]] spawn fw_fnc_spawnTemplate;
+```
 Bunker (Bunker is closest Building to Spawn Position):
-````sqf
-nul=["a2","GARRISON",4,[5,1]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["a2", "GARRISON", 4, [5, 1]] spawn fw_fnc_spawnTemplate;
+```
 
 ### Garrison Mode (ZEI)
 ZEI Garrison of closest Building:
-````sqf
-nul=["o1","ZEI",4] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["o1", "ZEI", 4] spawn fw_fnc_spawnTemplate;
+```
 
 ### Vehicle Mode
 Default Vehicle Parameters spawning Template 9:
-````sqf
-nul=["vs1","VEHICLE",9,["is1",false,["a1","R"]]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["vs1", "VEHICLE", 9, ["is1", false, ["a1", "R"]]] spawn fw_fnc_spawnTemplate;
+```
 Vehicle Parameters spawning Template 11 with split-group-size 6:
-````sqf
-nul=["vs2","VEHICLE",11,["is2",false,["a2","R"],6]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["vs2", "VEHICLE", 11, ["is2", false, ["a2", "R"], 6]] spawn fw_fnc_spawnTemplate;
+```
 ### Air Mode
 Enemy on the Hunt:
-````sqf
-nul=["a1","AIR",5,["a1","SAD","AWARE"]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["a1", "AIR", 5, ["a1", "SAD", "AWARE"]] spawn fw_fnc_spawnTemplate;
+```
 Air Patrol:
-````sqf
-nul=["a1","AIR",5,["a1","SAD","AWARE","a1"]] spawn fw_fnc_spawnTemplate;
-````
+```sqf
+["a1", "AIR", 5, ["a1", "SAD", "AWARE", "a1"]] spawn fw_fnc_spawnTemplate;
+```
