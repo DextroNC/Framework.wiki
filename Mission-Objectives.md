@@ -240,17 +240,17 @@ More Info: https://github.com/acemod/ACE3/issues/2816
 
 Preparation:
 * Create a Trigger (size will be the Hack Area)
-* Assign Variable Name (Example: hack)
-* Ensure Laptop is available to Players (add this: "this additemcargoGlobal ["SR_Laptop", 1];" to the init box of a container).
-* Add Trigger Name to Array in MissionFolder/initPlayerLocal.sqf (SR_Hack_Area = [hack];
-* Add "SR_Hack = [hack];" and "publicVariable "SR_Hack";" into phase 0 of Mission Manager.
+* Assign Variable Name (Example: `hack`)
+* Ensure Laptop is available to Players (add `this additemcargoGlobal ["SR_Laptop", 1];` to `MissionFolder/loadouts/_big_box.sqf`).
+* Add Trigger Name to Array in `MissionFolder/initPlayerLocal.sqf` (SR_Hack = [hack];
+* Add `SR_Hack = [hack];` and `publicVariable "SR_Hack";` into phase 0 of Mission Manager.
 
 Trigger Setup to assess success:
-* Condition: hack getVariable ["SR_Hack",0] == 100
+* Condition: `hack getVariable ["SR_Hack",0] == 100`
 
 Comment:
-* Multiple Hack Areas are possible _Example:_ SR_Hack_Area = [hack,hack2,hack3];
-* Example Trigger Name: hack
+* Multiple Hack Areas are possible _Example:_ `SR_Hack_Area = [hack,hack2,hack3];`
+* Example Trigger Name: `hack`
 
 </details>
 
