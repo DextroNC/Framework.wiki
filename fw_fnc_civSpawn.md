@@ -17,17 +17,17 @@ Use square zones whenever possible for this function. Because when defining a zo
 
 Only Civilians 7 in an Area:
 ````sqf
-nul = ["p0",["LOP_CHR_Civ_Tak"],7] spawn fw_fnc_civSpawn;
+["p0", ["LOP_CHR_Civ_Tak"], 7] spawn fw_fnc_civSpawn;
 ````
 
 5 Civilians and 2 Suicide Bombers in an Area:
 ````sqf
-nul = ["p0",["LOP_CHR_Civ_Tak"],5,2] spawn fw_fnc_civSpawn;
+["p0", ["LOP_CHR_Civ_Tak"], 5, 2] spawn fw_fnc_civSpawn;
 ````
 
 9 Civilians and 0 Suicide Bombers, but 1 Sleeper each in an Area:
 ````sqf
-nul = ["p0",["LOP_CHR_Civ_Tak"],9,0,1,1] spawn fw_fnc_civSpawn;
+["p0", ["LOP_CHR_Civ_Tak"], 9, 0, 1, 1] spawn fw_fnc_civSpawn;
 ````
 
 
