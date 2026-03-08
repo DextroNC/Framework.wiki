@@ -49,7 +49,11 @@ _! Note that the Mode you select often comes with different Parameters and Funct
       * `Zone`
       * `Mode`
       * `Optional: Parameters`
-   * Optional: `Split` as `Integer` (default: 4) - Group will split up in smaler Groups.
+   * Optional: `Cargo Patrol Array` - alternate patrol parameters for the the cargo on an armed vehicle.
+      * `Zone`
+      * `Mode`
+      * `Optional: Parameters`
+   * Optional: `Split` as `Integer` (default: 4) - Group will split up in smaller Groups.
 
 ### Air Mode
 * `Spawn` as `String` - Spawn Point for the Unit (Markername).
