@@ -265,7 +265,9 @@ Trigger Expression:
 ```
 * Condition (Convoy has lost "x" amount of vehicles):
 ```sqf
-({!alive _x || (damage _x > 0.8)} count (SR_Convoy getVariable ["convVehicles",[]])) >= <number of disabled vics for obj to succeed>
+({
+	!alive _x || (damage _x > 0.8) || (side _x == civilian
+} count (SR_Convoy getVariable ["convVehicles",[]])) >= <number of disabled vics for obj to succeed>
 ```
 * Condition (Convoy has reached its destination):
 ```sqf
@@ -306,7 +308,7 @@ SR_Convoy = [_startMarker, _vehicleTemplates, _convoyWaypoints, _spacing, _speed
 
 [Demo Video](https://www.youtube.com/watch?v=6WsfltkLOvM)
 
-Convoy system inspired by Naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
+Convoy system inspired by naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
 
 Read the [function page](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy) for more information on parameters and other functionality.
 
