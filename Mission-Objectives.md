@@ -260,14 +260,14 @@ Comment:
 Trigger Expression:
 * Condition (Convoy has been ambushed):
 ```sqf
-((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false]) &&
-!((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
+(SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false] &&
+!(SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false]
 ```
 * Condition (Convoy has lost "x" amount of vehicles):
 ```sqf
-({
-	!alive _x || (damage _x > 0.8) || (side _x == civilian
-} count (SR_Convoy getVariable ["convVehicles",[]])) >= <number of disabled vics for obj to succeed>
+{
+	!alive _x || (damage _x > 0.8) || (side _x == civilian)
+} count (SR_Convoy getVariable ["convVehicles",[]]) >= <number of disabled vics for obj to succeed>
 ```
 * Condition (Convoy has reached its destination):
 ```sqf
