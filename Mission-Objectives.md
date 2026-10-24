@@ -9,8 +9,25 @@ All Trigger settings which are not specifically mentioned are the default settin
 
 ## Objectives
 
-<details>
-  <summary>Area Cleared</summary>
+* [[Area Cleared](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#area-cleared)](#area-cleared)
+* [[Destroy Object(s) / Kill a Person(s)](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#destroy-objects--kill-a-persons)](#destroy-objects--kill-a-persons)
+* [[Protect Objects / Protect a Person](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#protect-objects--protect-a-person)](#protect-objects--protect-a-person)
+* [[Destroy Buildings](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#destroy-buildings)](#destroy-buildings)
+* [[Incendiary Deployment](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#incendiary-deployment)](#incendiary-deployment)
+* [[Hostages at Gunpoint](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#hostages-at-gunpoint)](#hostages-at-gunpoint)
+* [[Hostages as hidden hostiles](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#hostages-as-hidden-hostiles)](#hostages-as-hidden-hostiles)
+* [[HVT Arrest/Kill](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#hvt-arrestkill)](#hvt-arrestkill)
+* [[IED Defusal](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#ied-defusal)](#ied-defusal)
+* [[Dogtag Collection](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#dogtag-collection)](#dogtag-collection)
+* [[Intel Collection](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#intel-collection)](#intel-collection)
+* [[Investigation](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#investigation)](#investigation)
+* [[Rescue Wounded](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#rescue-wounded)](#rescue-wounded)
+* [[Hacking](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#hacking)](#hacking)
+* [[Convoy Ambush](https://github.com/DextroNC/Framework/wiki/Mission-Objectives/_edit#convoy-ambush)](#convoy-ambush)
+
+***
+
+### Area Cleared
 
 Trigger Activation:
 * Activation: Seized by BLUFOR(or faction we're playing as)
@@ -20,11 +37,8 @@ Comment:
 * Activated when the BLUFOR is in control of the area. Strength matters, which means one enemy tank can be in control of an area while ten players are still present.
 * All inside Trigger Size
 
-</details>
 
-
-<details>
-  <summary>Destroy Object(s) / Kill a Person(s)</summary>
+### Destroy Object(s) / Kill a Person(s)
 
 Trigger Expression:
 * Condition: !alive target
@@ -39,10 +53,8 @@ Comment:
 * Objects mostly Ammo Boxes or Vehicles
 * use in editor debug console: do3DENAction "ToggleMapIDs";
 
-</details>
 
-<details>
-  <summary>Protect Objects / Protect a Person</summary>
+### Protect Objects / Protect a Person
 
 Trigger Expression:
 * Condition: alive target
@@ -51,12 +63,8 @@ Comment:
 * target: Variable Name of Object or Unit
 * Works for Units and Objects
 
-</details>
 
-
-
-<details>
-  <summary>Destroy Buildings</summary>
+### Destroy Buildings
 
 Preparation:
 * Find Building ID
@@ -83,11 +91,9 @@ Trigger Expression:
 Comment:
 * You might have to remove the "Building" parameter from the nearestObject command when the building you are targeting is not actually classified as a building, in these szenarios you need to find the class type of the object. This should not be used without the class type parameter.
 
-</details>
 
+### Incendiary Deployment
 
-<details>
-  <summary>Incendiary Deployment</summary>
 Trigger Expression:
 * Condition: count (position thisTrigger nearObjects ["rhs_ammo_an_m14_th3", 3]) > 0
 
@@ -95,12 +101,9 @@ Comment:
 * Inendiary Grenade Classname for Inventory: "rhs_mag_an_m14_th3"
 * 3: distance from Trigger Position
 
-</details>
 
+### Hostages at Gunpoint
 
-
-<details>
-  <summary>Hostages at Gunpoint</summary>
 Hostages are not being engaged by Guards. Once the Trigger triggers, Hostages will be engaged by guards.
 
 Preparation:
@@ -125,10 +128,8 @@ Comment:
 * Example assumption is Resistance faction is hostile to Guard's faction
 * Trigger: Timer Countdown advisable giving players more time
 
-</details>
 
-<details>
-  <summary>Hostages as hidden hostiles</summary>
+### Hostages as hidden hostiles
 
 Hostages who blow themselves up when being loaded into a vehicle if they have a Hand Grenade in their inventory or pull out a gun.
 
@@ -144,10 +145,8 @@ Comment:
 * 1 gives HVT grenade for suicide bombing.
 * 2 gives HVT pistol and enabled him to break his zip tie. 
 
-</details>
 
-<details>
-  <summary>HVT Arrest/Kill</summary>
+### HVT Arrest/Kill
 
 * HVT
    * Assign Variable Name (Example: hvt)
@@ -168,10 +167,8 @@ Comment:
 * 20: Minimum distance from Player for HVT to surrender
 * Last Param in fw_fnc_hvt is vehicle use true/false
 
-</details>
 
-<details>
-  <summary>IED Defusal</summary>
+### IED Defusal
 
 * IED
    * Object: Use the explosives found in Props (Yellow Objects tab) > IEDD Notebock > IEDs
@@ -187,20 +184,17 @@ Comment:
 * In the object attributes, you should set the chance of dud/fake to 0% for IEDs the player must defuse
 * Chance of failure is quite high with this objective, consider the possibility that it does not get defused
 
-</details>
 
-<details>
-  <summary>Dogtag Collection</summary>
+### Dogtag Collection
+
 * Target
    * Assign Variable Name (Example: vip1)
 
 Trigger Expression:
 * Condition: ((vip1 getVariable "ace_dogtags_dogtagTaken") isEqualTo vip1)
 
-</details>
 
-<details>
-  <summary>Intel Collection</summary>
+### Intel Collection
 
 * Intel Object
    * Assign Variable Name (Example: intel1)
@@ -209,10 +203,8 @@ Trigger Expression:
 Trigger Expression:
 * Condition: !alive intel1
 
-</details>
 
-<details>
-  <summary>Investigation</summary>
+### Investigation
 
 * Investigation Object
    * Assign Variable Name (Example: intel1)
@@ -221,10 +213,8 @@ Trigger Expression:
 Trigger Expression:
 * Condition: intel1 getVariable ["SR_Investigated",false]
 
-</details>
 
-<details>
-  <summary>Rescue Wounded</summary>
+### Rescue Wounded
 
 * Wounded
    * Init Line: [this, true,6000,true] call ace_medical_fnc_setUnconscious;
@@ -233,10 +223,8 @@ Trigger Expression:
 
 More Info: https://github.com/acemod/ACE3/issues/2816
 
-</details>
 
-<details>
-  <summary>Hacking</summary>
+### Hacking
 
 Preparation:
 * Create a Trigger (size will be the Hack Area)
@@ -252,10 +240,8 @@ Comment:
 * Multiple Hack Areas are possible _Example:_ `SR_Hack_Area = [hack,hack2,hack3];`
 * Example Trigger Name: `hack`
 
-</details>
 
-<details>
-  <summary>Convoy Ambush</summary>
+### Convoy Ambush
 
 Trigger Expression:
 * Condition (Convoy has been ambushed):
@@ -304,10 +290,8 @@ Comments:
 SR_Convoy = [_startMarker, _vehicleTemplates, _convoyWaypoints, _spacing, _speed] call fw_fnc_initConvoy;
 ```
 
-[Demo Video](https://www.youtube.com/watch?v=6WsfltkLOvM)
+[[Demo Video](https://www.youtube.com/watch?v=6WsfltkLOvM)](https://www.youtube.com/watch?v=6WsfltkLOvM)
 
-Convoy system inspired by Naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
+Convoy system inspired by Naga's [[Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774)](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
 
-Read the [function page](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy) for more information on parameters and other functionality.
-
-</details>
+Read the [[function page](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy)](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy) for more information on parameters and other functionality.
