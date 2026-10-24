@@ -306,7 +306,7 @@ Comments:
 SR_Convoy = [_startMarker, _vehicleTemplates, _convoyWaypoints, _spacing, _speed] call fw_fnc_initConvoy;
 ```
 
-[Demo Video](https://www.youtube.com/watch?v=6WsfltkLOvM)
+[Demo Video](https://youtu.be/DU1VOeelNd4)
 
 Convoy system inspired by naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
 
