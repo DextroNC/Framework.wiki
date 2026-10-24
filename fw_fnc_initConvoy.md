@@ -29,7 +29,7 @@ You can combine these to check for an ambush:
 !((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
 ```
 
-For more information on how to use the convoy in a mission see [the Convoy Ambush section in Mission Objectives](https://github.com/DextroNC/Framework/wiki/Mission-Objectives#Convoy_Ambush:~:text=Ambush-,Trigger).
+For more information on how to use the convoy in a mission see [the Convoy Ambush section in Mission Objectives](https://github.com/DextroNC/Framework/wiki/Mission-Objectives#Convoy_Ambush:~:text=%3A,-Condition%20%28Convoy).
 
 ## Examples
 Default (in a mission manager case):
