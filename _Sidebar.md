@@ -31,6 +31,7 @@
     - [fw_fnc_lockArea](https://github.com/DextroNC/Framework/wiki/fw_fnc_lockArea.sqf)
     - [fw_fnc_heloSpawn](https://github.com/DextroNC/Framework/wiki/fw_fnc_heloSpawn)
     - [fw_fnc_hvt](https://github.com/DextroNC/Framework/wiki/fw_fnc_hvt)
+    - [fw_fnc_initConvoy](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy)
     - [fw_fnc_paraDrop](https://github.com/DextroNC/Framework/wiki/fw_fnc_paraDrop)
     - [fw_fnc_patrol](https://github.com/DextroNC/Framework/wiki/fw_fnc_patrol)
     - [fw_fnc_recoverCall](https://github.com/DextroNC/Framework/wiki/fw_fnc_recoverCall)
