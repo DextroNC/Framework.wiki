@@ -266,7 +266,7 @@ Trigger Expression:
 * Condition (Convoy has lost "x" amount of vehicles):
 ```sqf
 {
-	!alive _x || (damage _x > 0.8) || (side _x == civilian)
+	!alive _x || (damage _x > 0.8) || (crew _x isEqualTo [])
 } count (SR_Convoy getVariable ["convVehicles",[]]) >= <number of disabled vics for obj to succeed>
 ```
 * Condition (Convoy has reached its destination):
