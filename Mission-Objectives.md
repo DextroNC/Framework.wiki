@@ -261,7 +261,7 @@ Trigger Expression:
 * Condition (Convoy has been ambushed):
 ```sqf
 (SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false] &&
-!(SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false]
+!((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
 ```
 * Condition (Convoy has lost "x" amount of vehicles):
 ```sqf
