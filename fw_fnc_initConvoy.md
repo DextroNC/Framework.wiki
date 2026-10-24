@@ -25,7 +25,7 @@ When a convoy is stopped (either from contact or reaching its destiantion), it s
 
 You can combine these to check for an ambush:
 ```sqf
-((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false]) && 
+(SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false] && 
 !((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
 ```
 
