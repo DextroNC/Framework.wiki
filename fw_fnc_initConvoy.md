@@ -38,7 +38,7 @@ For example, you can use this to check if certain number of vehicles have been d
 ```sqf
 {
 	!alive _x || (damage _x > 0.8) || (crew _x isEqualTo [])
-} count (SR_Convoy getVariable ["convVehicles",[]])
+} count (SR_Convoy getVariable ["convVehicles",[]]) >= <number of disabled vics for obj to succeed>
 ```
 
 For more information on how to use the convoy in a mission see [the Convoy Ambush section in Mission Objectives](https://github.com/DextroNC/Framework/wiki/Mission-Objectives#Convoy_Ambush:~:text=%3A,-Condition%20%28Convoy).
