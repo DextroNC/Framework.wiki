@@ -30,7 +30,7 @@ You can combine these to check for an ambush:
 ```
 
 ## Examples
-Default (mission manager case):
+Default (in a mission manager case):
 ```sqf
 SR_Convoy = [
 	"convoy_spawn", // spawn marker
@@ -39,14 +39,14 @@ SR_Convoy = [
 ] call fw_fnc_initConvoy;
 publicVariable "SR_Convoy"; // Remember to broadcast!
 ```
-Default with Optional Spacing and Speed Parameters (HVT init line):
+Default with Optional Spacing and Speed Parameters Defined (in a mission manager case):
 ```sqf
 SR_Convoy = [
 	"convoy_spawn", // spawn marker
 	[6,5,4,3,2,6], // convoy definition
 	["wp_0","wp_1","wp_2"], // convoy path
-	5, // convoy spacing (Miami rush hour traffic)
-	100, // convoy speed (also Miami rush hour traffic)
+	35, // convoy spacing (meters)
+	60, // convoy speed (kph)
 ] call fw_fnc_initConvoy;
 publicVariable "SR_Convoy"; // Remember to broadcast!
 ```
