@@ -258,71 +258,56 @@ Comment:
   <summary>Convoy Ambush</summary>
 
 Trigger Expression:
-!alive target
+* Condition (Convoy has been ambushed):
+```sqf
+((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_terminate", false]) &&
+!((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
+```
+* Condition (Convoy has lost "x" amount of vehicles):
+```sqf
+({!alive _x || (damage _x > 0.8)} count (SR_Convoy getVariable ["convVehicles",[]])) >= <number of disabled vics for obj to succeed>
+```
+* Condition (Convoy has reached its destination):
+```sqf
+(SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false]
+```
 
 Comment:
-* target: Variable Name of a vehicle in the convoy that is to be destroyed.
+* SR_Convoy: Variable assigned when creating the convoy through the mission manager.
 
 Steps to create:
-1. Add the following to your mission's init.sqf:
+1. Define vehicle templates through fw_fnc_saveTemplate (same as you would for any other mission).
+2. Place down marker where the convoy will start from and give it a variable name (e.g. "convoy_spawn")
+3. Place down a series of empty markers representing the path the convoy will take and give them variable names (e.g. "wp_0", "wp_1", etc.)
+4. In a mission manager case, call fw_fnc_initConvoy:
 ```sqf
-// Convoy Function
-TOV_fnc_SimpleConvoy = { 
-	params ["_convoyGroup",["_convoySpeed",50],["_convoySeparation",50]];
-	_convoyGroup setFormation "COLUMN";
-	{(vehicle _x) limitSpeed _convoySpeed*1.15} forEach (units _convoyGroup);
-	(vehicle leader _convoyGroup) limitSpeed _convoySpeed;
-	while {sleep 10;true} do { 
-		{
-			(vehicle _x) setConvoySeparation _convoySeparation;
-			if (speed vehicle _x < 5) then {
-				(vehicle _x) doFollow (leader _convoyGroup);
-			};	
-		} forEach (units _convoyGroup)-(crew (vehicle (leader _convoyGroup)))-[player]; 
-	}; 
-};
-```
-2. Wherever you want the convoy to start, place down the vehicles starting with the lead vehicle. **Group each vehicle to the lead vehicle.**
+private _startMarker = "convoy_spawn"; // Marker name where convoy will spawn
+private _vehicleTemplates = [6,5,4,3,2,6]; // List of vehicle templates for the convoy, the order in the array corresponds to the spawn order
+private _convoyWaypoints = ["wp_0","wp_1","wp_2"]; // List of waypoints for the convoy to follow, the order in the array corresponds to the waypoint sequence
 
-3. Disable VCOM Formation Changes on **every driver in the convoy.** Add this to the init of every driver:
-```sqf
-this setVariable ["VCM_DisableForm",true]; 
-```
+SR_Convoy = [
+	_startMarker,
+	_vehicleTemplates,
+	_convoyWaypoints
+] call fw_fnc_initConvoy;
 
-4. On the front vehicle, under the group's attributes, set the formation to column and the behaviour to safe. Make sure the 'Combat Mode' is set to 'Open Fire, Keep Formation'. It's very important they're not allowed to change formation from column.
-
-5. Call the convoy script on the lead vehicle's init (not the group init):
-```sqf
-convoyScript = [group this, convoySpeed, convoySeparation, pushThrough] spawn TOV_fnc_SimpleConvoy;
+publicVariable "SR_Convoy"; // Broadcast convoy information to all clients
 ```
 Comments:
-* convoySpeed is the maximum speed (km/h) of each vehicle as an integer.
-* convoySeparation is the distance (metres) between each vehicle as an integer. Don't take this value for gospel if the terrain is hilly or vehicles have different speed capabilities. A BTR will struggle more up hill than a GAZ.
-* pushThrough is true/false - should the convoy push through contact? (true = yes)
-
-6. Give the group some waypoints. Recommend starting with a 'hold' waypoint so the convoy doesn't move until it's supposed to. You can put this just in front of the lead vehicle. Also place down some 'move' waypoints along the convoy's route. It'll take the shortest path my default, so if you want it to take a specific route which is longer, put waypoints down that specific road.
-
-Also try to avoid placing waypoints on corners or in spots where a vehicle in the convoy will be left on a different road to the lead, as they occasionally struggle rejoining the column then. They also may collide if one vehicle has bad brakes compared to the vehicle in front, so ensure you give more than 20m spacing between vehicles and don't try to make them do silly speeds
-
-7. Give the convoy a trigger to move. They seem to ignore 'set waypoint activation' on the 'hold' waypoint, so I usually do the following:
-
-Trigger condition: 
+* It is __CRITICAL__ that you include the `publicVariable "SR_Convoy";` line, otherwise the triggers for the relevant objectives will fail. This issue cannot be identified during local testing and will only be found while testing on the server.
+* While _startMarker can be an area marker, it's __HIGHLY SUGGESTED__ that you use an empty marker.
+* Vehicles will spawn along the road behind _startMarker and try to follow the lead vehicles path closely. Place the _startMarker on a long enough road and avoid paths with many tight corners, as vehicles may try to cut corners and get stuck.
+* As with any other functionality involving AI path, generally speaking the less waypoints given, the smoother the journey. Avoid placing waypoints directly on intersections. Waypoints should be placed on roads whenever possible.
+* The convoy will never move faster than the max speed of the slowest vehicles, keep that in mind when timing objectives.
+* By default convoy vehicles will try to keep 35 m of separation and move at 60 kph. This can be changed using optional parameter like this:
 ```sqf
-["previous_task_id"] call BIS_fnc_taskState == "SUCCEEDED"
+SR_Convoy = [_startMarker, _vehicleTemplates, _convoyWaypoints, _spacing, _speed] call fw_fnc_initConvoy;
 ```
 
-Trigger On Activation:
-```sqf
-deleteWaypoint [ConvoyGroup, 1]; 
+[Demo Video](https://www.youtube.com/watch?v=6WsfltkLOvM)
 
-```
+Convoy system inspired by Naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
 
-This checks whether the previous task has been completed, and deletes the first waypoint in the convoy's waypoints (typically a hold marker)
-
-Comments:
-* convoyGroup is the variable name of the convoy's group
-* 1 is the 'hold' waypoint's position in the group's waypoint array, being the first waypoint it has. The waypoints will be re-indexed after this is deleted, so waypoint 2 will become waypoint 1 and so on.
-
-Convoy Script Source: https://forums.bohemia.net/forums/topic/226608-simple-convoy-script-release/
+Read the function page for more information on parameters and other functionality.
 
 </details>
