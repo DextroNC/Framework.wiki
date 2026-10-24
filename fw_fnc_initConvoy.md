@@ -29,6 +29,18 @@ You can combine these to check for an ambush:
 !((SR_Convoy getVariable ["leadVic",objNull]) getVariable ["convoy_arrived", false])
 ```
 
+If for whatever reason you need to retrieve the list of vehicles in the convoy, use:
+```sqf
+SR_Convoy getVariable ["convVehicles",[]]
+```
+
+For example, you can use this to check if certain number of vehicles have been destroy, damaged, or abandoned for an objective:
+```sqf
+{
+	!alive _x || (damage _x > 0.8) || (crew _x isEqualTo [])
+} count (SR_Convoy getVariable ["convVehicles",[]])
+```
+
 For more information on how to use the convoy in a mission see [the Convoy Ambush section in Mission Objectives](https://github.com/DextroNC/Framework/wiki/Mission-Objectives#Convoy_Ambush:~:text=%3A,-Condition%20%28Convoy).
 
 ## Examples
