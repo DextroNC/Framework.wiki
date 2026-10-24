@@ -308,6 +308,6 @@ SR_Convoy = [_startMarker, _vehicleTemplates, _convoyWaypoints, _spacing, _speed
 
 Convoy system inspired by Naga's [Better Convoy](https://steamcommunity.com/workshop/filedetails/?id=2801179774) mod.
 
-Read the function page for more information on parameters and other functionality.
+Read the [function page](https://github.com/DextroNC/Framework/wiki/fw_fnc_initConvoy) for more information on parameters and other functionality.
 
 </details>
