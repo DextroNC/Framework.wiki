@@ -5,7 +5,9 @@ It recommends using [Visual Studio Code](https://code.visualstudio.com/) or [Not
 
 For using git, it is recommended to use [Git Bash](https://gitforwindows.org/).
 
-## Installing the compositions
+## Installing the compositions **(legacy - use the included compositions now)**
+
+As of 27-10-2026, most mission making compositions are available Under Compositions (a.k.a the Group tab in the Eden Editor) > Props (Yellow) > "7R Mission-Making Compositions"
 
 Copy the `Compositions` folder to your Arma 3 Documents folder. `C:\Users\YourWindowsUsername\Documents\Arma 3`
 
