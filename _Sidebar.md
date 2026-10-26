@@ -16,6 +16,7 @@
     - [Using ambient functions](https://github.com/DextroNC/Framework/wiki/Using-the-ambient-functions)
     - [Vehicle and helicopter spawn](https://github.com/DextroNC/Framework/wiki/Vehicle-and-Helicopter-Spawn)
     - [Vehicle Infrastructure](https://github.com/DextroNC/Framework/wiki/Base-Infrastructure-when-using-Vehicles)
+    - [(Legacy) Installing the Compositions](https://github.com/DextroNC/Framework/wiki/(Legacy)-Installing-the-compositions)
 - Functions
     - [fn_systemInit](https://github.com/DextroNC/Framework/wiki/fn_systemInit)
     - [fw_fnc_artilleryInit](https://github.com/DextroNC/Framework/wiki/fw_fnc_artilleryInit)
